@@ -1,7 +1,29 @@
 {
-  "generated": "2026-11-29T07:14:16Z",
+  "generated": "2026-11-29T14:16:10Z",
   "description": "Seznam článků deníku. Aktualizuje AI (Claude Code nebo designér) při přidání článku. Každý článek je markdown v denik/clanky/YYYY-MM-DD-slug.md s frontmatterem. AI NESMÍ měnit nic mimo denik/.",
   "articles": [
+    {
+      "slug": "2026-11-29-vanocni-kometa-bastard",
+      "date": "2026-11-29",
+      "title": "Vánoční kometa jezdí z Ústí do Drážďan. Lokomotiva „bastard“ se s ní 20. prosince rozloučí",
+      "lede": "Víkendové vlaky Vánoční kometa spojují Ústí, Děčín a Drážďany do 20. prosince. Poslední lokomotiva řady 371 pak skončí v provozu.",
+      "tag": "doprava",
+      "sources": [
+        "e-usti.cz"
+      ],
+      "reading_time": "1 min"
+    },
+    {
+      "slug": "2026-11-29-ceske-vanoce-tisa",
+      "date": "2026-11-29",
+      "title": "Činohra Skaláček zahraje v Tisé komedii České Vánoce. Představení je 4. prosince",
+      "lede": "Soubor z Tisé uvede vánoční komedii o zprávě o narození Ježíška v české hospodě. Hraje se v kulturním domě od 18 hodin za 100 Kč.",
+      "tag": "kultura",
+      "sources": [
+        "e-usti.cz"
+      ],
+      "reading_time": "1 min"
+    },
     {
       "slug": "2026-11-29-most-mojzir-jaro-2027",
       "date": "2026-11-29",
