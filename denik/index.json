@@ -1,7 +1,40 @@
 {
-  "generated": "2026-11-28T14:14:13Z",
+  "generated": "2026-11-29T07:14:16Z",
   "description": "Seznam článků deníku. Aktualizuje AI (Claude Code nebo designér) při přidání článku. Každý článek je markdown v denik/clanky/YYYY-MM-DD-slug.md s frontmatterem. AI NESMÍ měnit nic mimo denik/.",
   "articles": [
+    {
+      "slug": "2026-11-29-most-mojzir-jaro-2027",
+      "date": "2026-11-29",
+      "title": "Nový most v Mojžíři se otevře až na jaře 2027. Izolaci mostovky zastavil mráz",
+      "lede": "ŘSD odkládá otevření estakády na I/62 o půl roku. Hydroizolaci nelze dělat v mrazu, osobní auta dál pojedou přes Mojžíř a Neštěmice.",
+      "tag": "doprava",
+      "sources": [
+        "ustecky.denik.cz"
+      ],
+      "reading_time": "2 min"
+    },
+    {
+      "slug": "2026-11-29-forbina-paulova-sucharipa",
+      "date": "2026-11-29",
+      "title": "Ústeckou forbínu zakončí Paulová a Suchařípa. Komedii Ani spolu, ani bez sebe hrají 2. prosince",
+      "lede": "Dvacátý ročník přehlídky Ústecká forbína vrcholí. Ve středu 2. prosince přijede do Divadla města komedie o dvou hašteřivých sousedech.",
+      "tag": "kultura",
+      "sources": [
+        "ustecky.denik.cz"
+      ],
+      "reading_time": "1 min"
+    },
+    {
+      "slug": "2026-11-29-detske-domovy-transformace",
+      "date": "2026-11-29",
+      "title": "Dětské domovy v kraji se mění na rodinné skupiny. Chybí psychologové a vychovatelé",
+      "lede": "V krajských dětských domovech žije asi 730 dětí. Šest domovů přechází na menší rodinné skupiny, chybí ale odborníci i peníze na úvazky.",
+      "tag": "lidé",
+      "sources": [
+        "ustecky.denik.cz"
+      ],
+      "reading_time": "2 min"
+    },
     {
       "slug": "2026-11-28-aplikace-ucko-lanovka",
       "date": "2026-11-28",
