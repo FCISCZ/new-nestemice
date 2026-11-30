@@ -1,7 +1,29 @@
 {
-  "generated": "2026-11-30T07:14:24Z",
+  "generated": "2026-11-30T14:15:31Z",
   "description": "Seznam článků deníku. Aktualizuje AI (Claude Code nebo designér) při přidání článku. Každý článek je markdown v denik/clanky/YYYY-MM-DD-slug.md s frontmatterem. AI NESMÍ měnit nic mimo denik/.",
   "articles": [
+    {
+      "slug": "2026-11-30-trolejbus-567-rozlucka",
+      "date": "2026-11-30",
+      "title": "Trolejbus 567 vyjede v neděli 6. prosince naposledy. Na rozlučkové okruhy je třeba se přihlásit do čtvrtka",
+      "lede": "Dopravní podnik vyřazuje historický trolejbus Škoda 15 Tr č. 567. V neděli pojede dva okruhy městem, přihlášky do čtvrtka 3. prosince.",
+      "tag": "doprava",
+      "sources": [
+        "dpmul.cz"
+      ],
+      "reading_time": "2 min"
+    },
+    {
+      "slug": "2026-11-30-estonsko-prednaska",
+      "date": "2026-11-30",
+      "title": "Cestovatel Libor Drahoňovský vypráví 2. prosince o Estonsku. Přednáška v Paláci Zdar je zdarma",
+      "lede": "Informační středisko města zve ve středu 2. prosince od 17 hodin na cestovatelskou přednášku o Estonsku. Vstup je zdarma.",
+      "tag": "kultura",
+      "sources": [
+        "usti.cz"
+      ],
+      "reading_time": "1 min"
+    },
     {
       "slug": "2026-11-30-straznici-prevence",
       "date": "2026-11-30",
