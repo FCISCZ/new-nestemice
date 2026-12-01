@@ -1,7 +1,51 @@
 {
-  "generated": "2026-12-01T07:14:01Z",
+  "generated": "2026-12-01T14:16:49Z",
   "description": "Seznam článků deníku. Aktualizuje AI (Claude Code nebo designér) při přidání článku. Každý článek je markdown v denik/clanky/YYYY-MM-DD-slug.md s frontmatterem. AI NESMÍ měnit nic mimo denik/.",
   "articles": [
+    {
+      "slug": "2026-12-01-mikulas-zoo",
+      "date": "2026-12-01",
+      "title": "Mikuláš přijde v sobotu do zoo. Z Lidického náměstí pojede čtyřikrát zoovláček",
+      "lede": "V sobotu 5. prosince rozdá Mikuláš v ústecké zoo nadílku. Zoovláček pojede od divadla v 9:30, 11:00, 12:30 a 14:00.",
+      "tag": "komunita",
+      "sources": [
+        "zoousti.cz"
+      ],
+      "reading_time": "1 min"
+    },
+    {
+      "slug": "2026-12-01-vanocni-odznaky-muzeum",
+      "date": "2026-12-01",
+      "title": "Muzeum vystavuje vánoční odznaky z první světové války. Výtěžek z nich šel vojákům i vdovám",
+      "lede": "Exponátem prosince jsou v ústeckém muzeu patriotické odznaky. Odznak Vánoce v poli 1914 si koupilo přes 60 tisíc lidí.",
+      "tag": "kultura",
+      "sources": [
+        "ustecky.denik.cz"
+      ],
+      "reading_time": "1 min"
+    },
+    {
+      "slug": "2026-12-01-nehoda-a17-tunely",
+      "date": "2026-12-01",
+      "title": "Nehoda kamionů za hranicí zastavila dálnici. Tunely na D8 byly zavřené, tvořily se kolony",
+      "lede": "Nehoda kamionů na německé A17 v úterý zastavila provoz i v tunelech Libouchec a Panenská. Objížďka vedla přes Petrovice.",
+      "tag": "doprava",
+      "sources": [
+        "ustecky.denik.cz"
+      ],
+      "reading_time": "1 min"
+    },
+    {
+      "slug": "2026-12-01-koledy-zakazany-ovoce",
+      "date": "2026-12-01",
+      "title": "Na Lidickém náměstí zazpívá koledy punková kapela zakázanÝovoce. Hraje je poprvé v historii",
+      "lede": "Česko zpívá koledy na Lidickém náměstí 9. prosince doprovodí zakázanÝovoce. Kapela měla v Ústí svůj první koncert v roce 2005.",
+      "tag": "kultura",
+      "sources": [
+        "ustecky.denik.cz"
+      ],
+      "reading_time": "1 min"
+    },
     {
       "slug": "2026-12-01-robot-single-port",
       "date": "2026-12-01",
