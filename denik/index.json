@@ -1,7 +1,41 @@
 {
-  "generated": "2026-11-30T14:15:31Z",
+  "generated": "2026-12-01T07:14:01Z",
   "description": "Seznam článků deníku. Aktualizuje AI (Claude Code nebo designér) při přidání článku. Každý článek je markdown v denik/clanky/YYYY-MM-DD-slug.md s frontmatterem. AI NESMÍ měnit nic mimo denik/.",
   "articles": [
+    {
+      "slug": "2026-12-01-robot-single-port",
+      "date": "2026-12-01",
+      "title": "Masarykova nemocnice jako první v Česku operovala gynekologickou pacientku robotem přes jediný řez",
+      "lede": "Gynekologie Masarykovy nemocnice použila poprvé v Česku robot da Vinci Single Port. Nástroje i kamera vstupují do těla jediným řezem.",
+      "tag": "lidé",
+      "sources": [
+        "kzcr.eu",
+        "ustecky.denik.cz"
+      ],
+      "reading_time": "2 min"
+    },
+    {
+      "slug": "2026-12-01-oprava-socialni-pece",
+      "date": "2026-12-01",
+      "title": "V ulici Sociální péče u nemocnice se do soboty opravují okraje vozovky. Část vozovky je zúžená",
+      "lede": "Do soboty 5. prosince se v Sociální péči frézují a asfaltují okraje silnice. Vjezd do Masarykovy nemocnice i garáží zůstává otevřený.",
+      "tag": "doprava",
+      "sources": [
+        "kzcr.eu"
+      ],
+      "reading_time": "1 min"
+    },
+    {
+      "slug": "2026-12-01-vanoce-v-lese-vystava",
+      "date": "2026-12-01",
+      "title": "Keramická dílna DDM vystavuje v Informačním středisku. Výstava Vánoce v lese potrvá do 21. prosince",
+      "lede": "Keramická dílna DDM ukazuje vánoční výrobky v Informačním středisku města. Výstava Vánoce v lese je k vidění od 2. do 21. prosince.",
+      "tag": "kultura",
+      "sources": [
+        "ddmul.cz"
+      ],
+      "reading_time": "1 min"
+    },
     {
       "slug": "2026-11-30-trolejbus-567-rozlucka",
       "date": "2026-11-30",
