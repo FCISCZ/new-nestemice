@@ -1,7 +1,19 @@
 {
-  "generated": "2026-12-01T14:16:49Z",
+  "generated": "2026-12-02T07:14:18Z",
   "description": "Seznam článků deníku. Aktualizuje AI (Claude Code nebo designér) při přidání článku. Každý článek je markdown v denik/clanky/YYYY-MM-DD-slug.md s frontmatterem. AI NESMÍ měnit nic mimo denik/.",
   "articles": [
+    {
+      "slug": "2026-12-02-komise-ctvrti-podrobnosti",
+      "date": "2026-12-02",
+      "title": "Komise čtvrtí mají mít pět až jedenáct členů. Starostka Neštěmic varuje, že nenahradí volené zastupitele",
+      "lede": "Město zveřejnilo pravidla 27 komisí čtvrtí včetně odměn a harmonogramu. Neštěmická starostka Tomková pochybuje, že nahradí obvod.",
+      "tag": "úřad",
+      "sources": [
+        "sjednoceni.usti.cz",
+        "ustecky.denik.cz"
+      ],
+      "reading_time": "2 min"
+    },
     {
       "slug": "2026-12-01-mikulas-zoo",
       "date": "2026-12-01",
