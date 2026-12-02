@@ -1,7 +1,29 @@
 {
-  "generated": "2026-12-02T07:14:18Z",
+  "generated": "2026-12-02T14:13:34Z",
   "description": "Seznam článků deníku. Aktualizuje AI (Claude Code nebo designér) při přidání článku. Každý článek je markdown v denik/clanky/YYYY-MM-DD-slug.md s frontmatterem. AI NESMÍ měnit nic mimo denik/.",
   "articles": [
+    {
+      "slug": "2026-12-02-zmeny-mhd-19-prosince",
+      "date": "2026-12-02",
+      "title": "Změny v MHD začnou až 19. prosince. Noční linky a rozjezd od divadla dostanou nové časy",
+      "lede": "Kvůli prodloužené opravě Mezní ulice zavede DPMÚL změny až 19. prosince. Rozjezd od Divadla bude ve 23:16, noční linky jinak.",
+      "tag": "doprava",
+      "sources": [
+        "dpmul.cz"
+      ],
+      "reading_time": "1 min"
+    },
+    {
+      "slug": "2026-12-02-teplarna-trmice-miliardy",
+      "date": "2026-12-02",
+      "title": "ČEZ investuje do trmické teplárny 11,7 miliardy. Ústí čeká i výměna parovodů za horkovody",
+      "lede": "Teplárna v Trmicích dostane zdroj na biomasu v roce 2028 a paroplyn v roce 2030. Ve městě se vymění 22 km rozvodů tepla.",
+      "tag": "úřad",
+      "sources": [
+        "ustecky.denik.cz"
+      ],
+      "reading_time": "2 min"
+    },
     {
       "slug": "2026-12-02-komise-ctvrti-podrobnosti",
       "date": "2026-12-02",
