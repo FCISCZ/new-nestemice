@@ -1,7 +1,40 @@
 {
-  "generated": "2026-12-02T14:13:34Z",
+  "generated": "2026-12-03T07:12:25Z",
   "description": "Seznam článků deníku. Aktualizuje AI (Claude Code nebo designér) při přidání článku. Každý článek je markdown v denik/clanky/YYYY-MM-DD-slug.md s frontmatterem. AI NESMÍ měnit nic mimo denik/.",
   "articles": [
+    {
+      "slug": "2026-12-03-nehoda-d8-doksany",
+      "date": "2026-12-03",
+      "title": "Ranní nehoda kamionů zavřela D8 u Doksan. Na půl hodiny stály i tunely u Libouchce",
+      "lede": "Srážka dvou nákladních aut uzavřela D8 mezi Doksany a Roudnicí. Tunely Libouchec a Panenská byly zhruba půl hodiny zavřené.",
+      "tag": "doprava",
+      "sources": [
+        "ustecky.denik.cz"
+      ],
+      "reading_time": "1 min"
+    },
+    {
+      "slug": "2026-12-03-holcici-sobota-nrp",
+      "date": "2026-12-03",
+      "title": "Holčičí sobota. Město uspořádalo den krásy a sdílení pro dívky v náhradní rodinné péči",
+      "lede": "Magistrát připravil pro dívky z pěstounských rodin první Holčičí sobotu. Rady, účesy, líčení, dárky a setkání s vrstevnicemi.",
+      "tag": "komunita",
+      "sources": [
+        "usti.cz"
+      ],
+      "reading_time": "1 min"
+    },
+    {
+      "slug": "2026-12-03-cinoherak-spor-prispevek",
+      "date": "2026-12-03",
+      "title": "Spor o příspěvek Činoherního studia. Primátor podpořil radního, který doporučil text stáhnout",
+      "lede": "Činoherák zveřejnil prohlášení k Gaze, město se distancovalo. Primátor Vohryzka potvrdil, že stojí za výzvou radního Kvasničky.",
+      "tag": "kultura",
+      "sources": [
+        "ustecky.denik.cz"
+      ],
+      "reading_time": "1 min"
+    },
     {
       "slug": "2026-12-02-zmeny-mhd-19-prosince",
       "date": "2026-12-02",
