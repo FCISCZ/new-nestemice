@@ -1,7 +1,53 @@
 {
-  "generated": "2026-12-03T07:12:25Z",
+  "generated": "2026-12-03T14:16:56Z",
   "description": "Seznam článků deníku. Aktualizuje AI (Claude Code nebo designér) při přidání článku. Každý článek je markdown v denik/clanky/YYYY-MM-DD-slug.md s frontmatterem. AI NESMÍ měnit nic mimo denik/.",
   "articles": [
+    {
+      "slug": "2026-12-03-poplatek-odpad-zvyseni",
+      "date": "2026-12-03",
+      "title": "Poplatek za odpad má v Ústí stoupnout na 840 korun. Zastupitelé o něm rozhodnou 14. prosince",
+      "lede": "Vedení města navrhuje zdražit svoz odpadu ze 720 na 840 korun ročně, senioři by platili 420 Kč. Hlasovat se bude 14. prosince.",
+      "tag": "úřad",
+      "sources": [
+        "ustecky.denik.cz"
+      ],
+      "reading_time": "2 min"
+    },
+    {
+      "slug": "2026-12-03-benesuv-most-uzavirky",
+      "date": "2026-12-03",
+      "title": "Na Benešově mostě končí nástřik oblouku. Povodňová vana se zavře 6. a 12.–13. prosince",
+      "lede": "Lešení z oblouku zmizí do konce roku. Přístavní ulice pod mostem se zavře 6. a 12.–13. prosince, další uzavírka čeká v lednu.",
+      "tag": "doprava",
+      "sources": [
+        "ustecky.denik.cz",
+        "e-usti.cz"
+      ],
+      "reading_time": "2 min"
+    },
+    {
+      "slug": "2026-12-03-pozary-odpadu-predlice",
+      "date": "2026-12-03",
+      "title": "V Předlicích hořel odpad dvakrát během dopoledne. Ve dvoře domu i u garáží ve Sklářské",
+      "lede": "Hasiči ve čtvrtek dopoledne hasili v Předlicích odpad ve dvoře domu v Hrbovické ulici a u garáží ve Sklářské ulici.",
+      "tag": "komunita",
+      "sources": [
+        "ustecky.denik.cz",
+        "e-usti.cz"
+      ],
+      "reading_time": "1 min"
+    },
+    {
+      "slug": "2026-12-03-adventni-soutez-usti",
+      "date": "2026-12-03",
+      "title": "Jak dobře znáte Ústí? Město spustilo adventní kalendář s denní soutěží o dárky",
+      "lede": "Až do Štědrého dne město každý den zveřejní na Facebooku otázku o Ústí. Za správnou odpověď lze vyhrát dárek.",
+      "tag": "komunita",
+      "sources": [
+        "e-usti.cz"
+      ],
+      "reading_time": "1 min"
+    },
     {
       "slug": "2026-12-03-nehoda-d8-doksany",
       "date": "2026-12-03",
