@@ -1,7 +1,40 @@
 {
-  "generated": "2026-12-03T14:16:56Z",
+  "generated": "2026-12-04T07:13:03Z",
   "description": "Seznam článků deníku. Aktualizuje AI (Claude Code nebo designér) při přidání článku. Každý článek je markdown v denik/clanky/YYYY-MM-DD-slug.md s frontmatterem. AI NESMÍ měnit nic mimo denik/.",
   "articles": [
+    {
+      "slug": "2026-12-04-mhd-vanocni-provoz",
+      "date": "2026-12-04",
+      "title": "MHD o Vánocích. Na Štědrý den jezdí do 19 hodin, mezi svátky se ruší linky 78, 82 a 86",
+      "lede": "Na Štědrý den a Silvestra skončí denní spoje dřív, mezi svátky platí víkendové řády. Běžný provoz se vrátí 4. ledna.",
+      "tag": "doprava",
+      "sources": [
+        "dpmul.cz"
+      ],
+      "reading_time": "2 min"
+    },
+    {
+      "slug": "2026-12-04-hotel-maj-pozar",
+      "date": "2026-12-04",
+      "title": "V bývalém hotelu Máj znovu hořelo. Budova má nařízenou demolici, majitel se odvolává",
+      "lede": "V přízemí chátrajícího hotelu hořel odpad. Je to už několikátý požár letos, demolici nařízenou v roce 2024 brzdí odvolání.",
+      "tag": "komunita",
+      "sources": [
+        "e-usti.cz"
+      ],
+      "reading_time": "1 min"
+    },
+    {
+      "slug": "2026-12-04-nemocnice-akreditace",
+      "date": "2026-12-04",
+      "title": "Masarykova nemocnice obhájila akreditaci kvality a bezpečí. Certifikát platí do roku 2029",
+      "lede": "Ústecká nemocnice splnila téměř stovku národních standardů Spojené akreditační komise. Akreditaci obhájil i Chomutov.",
+      "tag": "lidé",
+      "sources": [
+        "e-usti.cz"
+      ],
+      "reading_time": "1 min"
+    },
     {
       "slug": "2026-12-03-poplatek-odpad-zvyseni",
       "date": "2026-12-03",
