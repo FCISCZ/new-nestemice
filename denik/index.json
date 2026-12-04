@@ -1,7 +1,51 @@
 {
-  "generated": "2026-12-04T07:13:03Z",
+  "generated": "2026-12-04T14:12:50Z",
   "description": "Seznam článků deníku. Aktualizuje AI (Claude Code nebo designér) při přidání článku. Každý článek je markdown v denik/clanky/YYYY-MM-DD-slug.md s frontmatterem. AI NESMÍ měnit nic mimo denik/.",
   "articles": [
+    {
+      "slug": "2026-12-04-divocaci-vlak-strekov",
+      "date": "2026-12-04",
+      "title": "Vlak na Střekově srazil čtyři divočáky. Uhynulá zvířata spadla z kolejí na silnici",
+      "lede": "Vlak v Děčínské ulici srazil večer čtyři divoká prasata. Strážníci řídili dopravu, myslivec odvezl zvířata, hasiči ošetřili silnici.",
+      "tag": "příroda",
+      "sources": [
+        "ustecky.denik.cz"
+      ],
+      "reading_time": "1 min"
+    },
+    {
+      "slug": "2026-12-04-vodne-stocne-2027",
+      "date": "2026-12-04",
+      "title": "Voda od ledna podraží. Vodné a stočné bude stát 164,19 koruny za kubík",
+      "lede": "Od 1. ledna stoupne cena vodného a stočného na 164,19 Kč za kubík. Běžná domácnost zaplatí asi o 45 korun měsíčně víc.",
+      "tag": "úřad",
+      "sources": [
+        "ustecky.denik.cz"
+      ],
+      "reading_time": "1 min"
+    },
+    {
+      "slug": "2026-12-04-ervin-dostalek-zemrel",
+      "date": "2026-12-04",
+      "title": "Zemřel Ervín Dostálek. Ústecký házenkářský trenér, učitel a cestovatel",
+      "lede": "Ve věku 82 let zemřel Ervín Dostálek. Desítky let trénoval ústecké házenkáře, učil ve Velkém Březně a procestoval třicet zemí.",
+      "tag": "lidé",
+      "sources": [
+        "ustecky.denik.cz"
+      ],
+      "reading_time": "1 min"
+    },
+    {
+      "slug": "2026-12-04-gastrostudio-keplerova",
+      "date": "2026-12-04",
+      "title": "Škola v Keplerově ulici otevřela nové gastrostudio pro praktickou výuku",
+      "lede": "Střední škola obchodu, řemesel a služeb otevřela při dni otevřených dveří nové gastrostudio. Žákům poslouží k praktické výuce.",
+      "tag": "komunita",
+      "sources": [
+        "ustecky.denik.cz"
+      ],
+      "reading_time": "1 min"
+    },
     {
       "slug": "2026-12-04-mhd-vanocni-provoz",
       "date": "2026-12-04",
