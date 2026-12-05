@@ -1,7 +1,40 @@
 {
-  "generated": "2026-12-04T14:12:50Z",
+  "generated": "2026-12-05T07:12:25Z",
   "description": "Seznam článků deníku. Aktualizuje AI (Claude Code nebo designér) při přidání článku. Každý článek je markdown v denik/clanky/YYYY-MM-DD-slug.md s frontmatterem. AI NESMÍ měnit nic mimo denik/.",
   "articles": [
+    {
+      "slug": "2026-12-05-vystava-betlemu-kostel",
+      "date": "2026-12-05",
+      "title": "Kostel se šikmou věží vystaví přes sto betlémů. Jubilejní 40. ročník začne 13. prosince",
+      "lede": "Výstava betlémů v kostele Nanebevzetí Panny Marie potrvá od 13. prosince do 3. ledna. Vystaví se i práce dětí z ústeckých škol.",
+      "tag": "kultura",
+      "sources": [
+        "ustecky.denik.cz"
+      ],
+      "reading_time": "1 min"
+    },
+    {
+      "slug": "2026-12-05-gymnazium-zachranari",
+      "date": "2026-12-05",
+      "title": "Budoucí medici z gymnázia v Jateční nahlédli k záchranářům i na linku 155",
+      "lede": "Deset maturantů, kteří se chystají na medicínu, si prohlédlo sanitku, vrtulník i operační středisko záchranné služby.",
+      "tag": "lidé",
+      "sources": [
+        "e-usti.cz"
+      ],
+      "reading_time": "1 min"
+    },
+    {
+      "slug": "2026-12-05-straznici-chabarovice-listopad",
+      "date": "2026-12-05",
+      "title": "Strážníci v Chabařovicích řešili v listopadu 128 událostí. Pomáhali seniorkám i se zaběhnutými psy",
+      "lede": "Listopadová svodka městské policie: zraněná seniorka, psi u jezera Milada, řidiči jezdící přes chodník a spolupráce s hasiči.",
+      "tag": "komunita",
+      "sources": [
+        "e-usti.cz"
+      ],
+      "reading_time": "2 min"
+    },
     {
       "slug": "2026-12-04-divocaci-vlak-strekov",
       "date": "2026-12-04",
