@@ -1,7 +1,40 @@
 {
-  "generated": "2026-12-05T07:12:25Z",
+  "generated": "2026-12-05T14:14:22Z",
   "description": "Seznam článků deníku. Aktualizuje AI (Claude Code nebo designér) při přidání článku. Každý článek je markdown v denik/clanky/YYYY-MM-DD-slug.md s frontmatterem. AI NESMÍ měnit nic mimo denik/.",
   "articles": [
+    {
+      "slug": "2026-12-05-stan-bez-domova",
+      "date": "2026-12-05",
+      "title": "Pro lidi bez domova je v mrazivých nocích připraven vytápěný stan u Domu Samaritán",
+      "lede": "Od 6. prosince je ve Štefánikově ulici vytápěný stan pro 15 lidí bez domova. Otevřeno v mrazivých nocích od 20 do 8 hodin, zdarma.",
+      "tag": "komunita",
+      "sources": [
+        "usti.cz"
+      ],
+      "reading_time": "1 min"
+    },
+    {
+      "slug": "2026-12-05-policie-advent-opatreni",
+      "date": "2026-12-05",
+      "title": "Policisté s dlouhými zbraněmi posílí v adventu dohled u obchodních center, nádraží i trhů",
+      "lede": "Krajská policie zvýší v adventu dohled na rušných místech. Jde o preventivní opatření, konkrétní hrozbu policie nezaznamenala.",
+      "tag": "úřad",
+      "sources": [
+        "usti.cz"
+      ],
+      "reading_time": "1 min"
+    },
+    {
+      "slug": "2026-12-05-seminar-skryta-rizika",
+      "date": "2026-12-05",
+      "title": "Ředitelé škol z celého kraje se na krajském úřadě učili rozpoznat grooming a nové drogy",
+      "lede": "Seminář pro vedení škol se věnoval manipulaci s dětmi, sexuálnímu zneužívání i novým návykovým látkám mezi žáky.",
+      "tag": "komunita",
+      "sources": [
+        "ustinadlabemdnes.cz"
+      ],
+      "reading_time": "2 min"
+    },
     {
       "slug": "2026-12-05-vystava-betlemu-kostel",
       "date": "2026-12-05",
