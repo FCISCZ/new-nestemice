@@ -1,7 +1,41 @@
 {
-  "generated": "2026-12-05T14:14:22Z",
+  "generated": "2026-12-06T07:14:36Z",
   "description": "Seznam článků deníku. Aktualizuje AI (Claude Code nebo designér) při přidání článku. Každý článek je markdown v denik/clanky/YYYY-MM-DD-slug.md s frontmatterem. AI NESMÍ měnit nic mimo denik/.",
   "articles": [
+    {
+      "slug": "2026-12-06-cinoherak-mesto-reditel",
+      "date": "2026-12-06",
+      "title": "Město tvrdí, že do Činoheráku nezasahuje. Ředitel chce nová pravidla pro politická prohlášení",
+      "lede": "Radnice žádá, aby politická stanoviska podepisovali konkrétní lidé. Ředitel Somoš chce, aby texty před zveřejněním posoudilo víc lidí.",
+      "tag": "kultura",
+      "sources": [
+        "usti.cz",
+        "ustecky.denik.cz"
+      ],
+      "reading_time": "2 min"
+    },
+    {
+      "slug": "2026-12-06-peter-lipa-koncert",
+      "date": "2026-12-06",
+      "title": "Peter Lipa Band zahraje v neděli večer v Národním domě. Koncert se přesunul z Domu kultury",
+      "lede": "Ozvěny festivalu Jazz XXX: Peter Lipa s kapelou hraje 6. prosince od 19 hodin v Národním domě. Koupené vstupenky platí dál.",
+      "tag": "kultura",
+      "sources": [
+        "ksul.cz"
+      ],
+      "reading_time": "1 min"
+    },
+    {
+      "slug": "2026-12-06-kutrova-kungsleden-prednaska",
+      "date": "2026-12-06",
+      "title": "Lucie Kutrová vypráví v Národním domě o polární expedici Kungsleden",
+      "lede": "Cestovatelka Lucie Kutrová popíše 8. prosince zimní přechod Kungsledenu za polárním kruhem. Část výtěžku půjde do útulků.",
+      "tag": "kultura",
+      "sources": [
+        "ksul.cz"
+      ],
+      "reading_time": "1 min"
+    },
     {
       "slug": "2026-12-05-stan-bez-domova",
       "date": "2026-12-05",
