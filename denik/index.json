@@ -1,7 +1,51 @@
 {
-  "generated": "2026-12-06T07:14:36Z",
+  "generated": "2026-12-06T14:13:31Z",
   "description": "Seznam článků deníku. Aktualizuje AI (Claude Code nebo designér) při přidání článku. Každý článek je markdown v denik/clanky/YYYY-MM-DD-slug.md s frontmatterem. AI NESMÍ měnit nic mimo denik/.",
   "articles": [
+    {
+      "slug": "2026-12-06-mikulasky-trolejbus",
+      "date": "2026-12-06",
+      "title": "Trolejbus plný Mikulášů a čertů objel v pátek zastávky od Všebořic po Klíši",
+      "lede": "Vyzdobený trolejbus DPMÚL vezl místo cestujících Mikuláše, anděly a čerty. Zastavil na Kamenném Vrchu, Skalce, v Doběticích i na Klíši.",
+      "tag": "doprava",
+      "sources": [
+        "ustecky.denik.cz"
+      ],
+      "reading_time": "1 min"
+    },
+    {
+      "slug": "2026-12-06-skoly-cizinci-knihovna",
+      "date": "2026-12-06",
+      "title": "Školy v krajské knihovně řešily výuku češtiny pro děti cizinců",
+      "lede": "V kraji je téměř pět tisíc žáků s jiným mateřským jazykem. Školy v knihovně řešily, jak organizovat jejich jazykovou přípravu.",
+      "tag": "komunita",
+      "sources": [
+        "ustecky.denik.cz"
+      ],
+      "reading_time": "1 min"
+    },
+    {
+      "slug": "2026-12-06-ponorka-smysly-prosinec",
+      "date": "2026-12-06",
+      "title": "Ponorka.smysly v prosinci. Vánoční hrátky pro nejmenší v DDM na Velké Hradební",
+      "lede": "Smyslové dopoledne Když zazvoní zvoneček pro děti od 1 do 6 let s rodičem: 11., 12. a 13. prosince od 9:30. Účast 120 Kč.",
+      "tag": "kultura",
+      "sources": [
+        "ddmul.cz"
+      ],
+      "reading_time": "1 min"
+    },
+    {
+      "slug": "2026-12-06-ochranovska-hvezda-vanoce",
+      "date": "2026-12-06",
+      "title": "Symbolem letošních Ústeckých Vánoc je Ochranovská hvězda",
+      "lede": "Nad trhy na Lidickém náměstí září Ochranovská hvězda. Mezi letošní novinky patří vyhlídkové kolo, Vánoční expres i hra pro děti.",
+      "tag": "kultura",
+      "sources": [
+        "e-usti.cz"
+      ],
+      "reading_time": "1 min"
+    },
     {
       "slug": "2026-12-06-cinoherak-mesto-reditel",
       "date": "2026-12-06",
