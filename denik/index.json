@@ -1,7 +1,51 @@
 {
-  "generated": "2026-12-07T07:13:26Z",
+  "generated": "2026-12-07T14:13:48Z",
   "description": "Seznam článků deníku. Aktualizuje AI (Claude Code nebo designér) při přidání článku. Každý článek je markdown v denik/clanky/YYYY-MM-DD-slug.md s frontmatterem. AI NESMÍ měnit nic mimo denik/.",
   "articles": [
+    {
+      "slug": "2026-12-07-rybova-mse-divadlo",
+      "date": "2026-12-07",
+      "title": "Rybovu mši uvede divadlo jako vánoční příběh. Koncertně zazní i v kostele v Krásném Březně",
+      "lede": "Divadlo města uvede 11. prosince scénickou Českou mši vánoční. Sbor Chorea Academica ji 13. prosince zazpívá u sv. Floriána v Krásném Březně.",
+      "tag": "kultura",
+      "sources": [
+        "ustecky.denik.cz"
+      ],
+      "reading_time": "1 min"
+    },
+    {
+      "slug": "2026-12-07-ortopedka-vanaskova",
+      "date": "2026-12-07",
+      "title": "Ortopedku Elišku Vaňáskovou od oboru odrazovali. V Masarykově nemocnici dnes operuje sama",
+      "lede": "Mladá lékařka šestým rokem pracuje na ústecké ortopedii, samostatně operuje kolena i klouby a chystá se na atestaci.",
+      "tag": "lidé",
+      "sources": [
+        "e-usti.cz"
+      ],
+      "reading_time": "2 min"
+    },
+    {
+      "slug": "2026-12-07-kradez-dodavka-kuryr",
+      "date": "2026-12-07",
+      "title": "Zloděj vybral peněženku z dodávky, zatímco řidič doručoval balík. Soud ho vyhostil",
+      "lede": "Cizinec ukradl v centru Ústí hotovost z kabiny dodávky kurýra. Dostal podmínku a vyhoštění na tři roky, policie radí zamykat auta.",
+      "tag": "komunita",
+      "sources": [
+        "e-usti.cz"
+      ],
+      "reading_time": "1 min"
+    },
+    {
+      "slug": "2026-12-07-prednaska-rim-francigena",
+      "date": "2026-12-07",
+      "title": "Pěšky do Říma. Marián Bok bude v Paláci Zdar vyprávět o pouti Via Francigena",
+      "lede": "Poslední letošní cestovatelská přednáška v informačním středisku bude 14. prosince od 17 hodin. Vstup zdarma, bezbariérově.",
+      "tag": "kultura",
+      "sources": [
+        "usti.cz"
+      ],
+      "reading_time": "1 min"
+    },
     {
       "slug": "2026-12-07-skola-krasne-brezno",
       "date": "2026-12-07",
