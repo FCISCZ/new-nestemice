@@ -1,7 +1,40 @@
 {
-  "generated": "2026-12-06T14:13:31Z",
+  "generated": "2026-12-07T07:13:26Z",
   "description": "Seznam článků deníku. Aktualizuje AI (Claude Code nebo designér) při přidání článku. Každý článek je markdown v denik/clanky/YYYY-MM-DD-slug.md s frontmatterem. AI NESMÍ měnit nic mimo denik/.",
   "articles": [
+    {
+      "slug": "2026-12-07-skola-krasne-brezno",
+      "date": "2026-12-07",
+      "title": "Škola v Krásném Březně ukázala opravenou kuchyni. Kraj za úpravy zaplatil skoro 23 milionů",
+      "lede": "Střední škola obchodu, řemesel a služeb ukázala novou kuchyni a cvičnou restauraci v Keplerově ulici. V Trmicích staví budovu pro řezníky a cukráře.",
+      "tag": "komunita",
+      "sources": [
+        "ustecky.denik.cz"
+      ],
+      "reading_time": "2 min"
+    },
+    {
+      "slug": "2026-12-07-anesteziologove-kurz",
+      "date": "2026-12-07",
+      "title": "Na kurzy anestezie do Masarykovy nemocnice jezdí primáři z celé republiky",
+      "lede": "Ústečtí anesteziologové už čtvrtým rokem školí zkušené kolegy v moderním vedení celkové anestezie. Kurzy prošlo asi padesát lékařů.",
+      "tag": "lidé",
+      "sources": [
+        "e-usti.cz"
+      ],
+      "reading_time": "1 min"
+    },
+    {
+      "slug": "2026-12-07-lanovka-udrzba-prosinec",
+      "date": "2026-12-07",
+      "title": "Lanovka na Větruši má v pondělí 7. prosince měsíční údržbu",
+      "lede": "Lanová dráha na Větruši je v pondělí kvůli plánované měsíční údržbě zavřená. Provoz se obnoví v úterý 8. prosince.",
+      "tag": "doprava",
+      "sources": [
+        "dpmul.cz"
+      ],
+      "reading_time": "1 min"
+    },
     {
       "slug": "2026-12-06-mikulasky-trolejbus",
       "date": "2026-12-06",
