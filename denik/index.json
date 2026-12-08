@@ -1,7 +1,40 @@
 {
-  "generated": "2026-12-07T14:13:48Z",
+  "generated": "2026-12-08T07:14:32Z",
   "description": "Seznam článků deníku. Aktualizuje AI (Claude Code nebo designér) při přidání článku. Každý článek je markdown v denik/clanky/YYYY-MM-DD-slug.md s frontmatterem. AI NESMÍ měnit nic mimo denik/.",
   "articles": [
+    {
+      "slug": "2026-12-08-koncert-vanoce-pro-kocku",
+      "date": "2026-12-08",
+      "title": "Vánoce pro kočku. Žáci ZUŠ Chabařovice zahrají v knihovně pro opuštěné kočky",
+      "lede": "Benefiční koncert ve středu 9. prosince v 18 hodin v Hudebním salónku. Vstupným je konzerva krmení nebo příspěvek do kasičky.",
+      "tag": "kultura",
+      "sources": [
+        "knihovnauk.cz"
+      ],
+      "reading_time": "1 min"
+    },
+    {
+      "slug": "2026-12-08-zkousky-nanecisto-knihovna",
+      "date": "2026-12-08",
+      "title": "Přijímačky nanečisto. Knihovna nabízí deváťákům v sobotu cvičné testy z češtiny a matematiky",
+      "lede": "V sobotu 12. prosince si žáci vyzkouší testy z češtiny a matematiky v časovém limitu. Zdarma, ale s rezervací.",
+      "tag": "komunita",
+      "sources": [
+        "knihovnauk.cz"
+      ],
+      "reading_time": "1 min"
+    },
+    {
+      "slug": "2026-12-08-vystava-bachmann-ujep",
+      "date": "2026-12-08",
+      "title": "Psaním proti válce. Vědecká knihovna UJEP otevírá výstavu o Ingeborg Bachmannové",
+      "lede": "Výstava ke stému výročí narození rakouské spisovatelky začíná vernisáží 8. prosince v 16 hodin a potrvá do konce měsíce.",
+      "tag": "kultura",
+      "sources": [
+        "naseveru.net"
+      ],
+      "reading_time": "1 min"
+    },
     {
       "slug": "2026-12-07-rybova-mse-divadlo",
       "date": "2026-12-07",
