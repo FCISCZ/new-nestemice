@@ -1,7 +1,51 @@
 {
-  "generated": "2026-12-08T07:14:32Z",
+  "generated": "2026-12-08T14:13:41Z",
   "description": "Seznam článků deníku. Aktualizuje AI (Claude Code nebo designér) při přidání článku. Každý článek je markdown v denik/clanky/YYYY-MM-DD-slug.md s frontmatterem. AI NESMÍ měnit nic mimo denik/.",
   "articles": [
+    {
+      "slug": "2026-12-08-trolejbus-lihova-tuzka",
+      "date": "2026-12-08",
+      "title": "Muž počmáral lihovkou interiér trolejbusu. Zadrželi ho strážníci s revizorem",
+      "lede": "Cestující pomaloval kameru a nechal ve voze devět nápisů. Strážníkům pomohl revizor, případ převzala Policie ČR.",
+      "tag": "doprava",
+      "sources": [
+        "e-usti.cz"
+      ],
+      "reading_time": "1 min"
+    },
+    {
+      "slug": "2026-12-08-kontroly-ridicu-vikend",
+      "date": "2026-12-08",
+      "title": "Víkendové kontroly v kraji. Pět řidičů mělo pozitivní test, dva odevzdali řidičák na místě",
+      "lede": "Policisté zastavili 519 aut. Nejčastěji řešili technické závady, pokuty dosáhly téměř 96 tisíc korun.",
+      "tag": "doprava",
+      "sources": [
+        "e-usti.cz"
+      ],
+      "reading_time": "1 min"
+    },
+    {
+      "slug": "2026-12-08-dobrovolnici-nemocnice-podekovani",
+      "date": "2026-12-08",
+      "title": "Dobrovolníci z Masarykovy nemocnice dostali poděkování ministra zdravotnictví",
+      "lede": "Za pacienty v ústecké nemocnici chodí 28 dobrovolníků včetně čtyř canisterapeutů. Krajská zdravotní hledá další.",
+      "tag": "lidé",
+      "sources": [
+        "e-usti.cz"
+      ],
+      "reading_time": "2 min"
+    },
+    {
+      "slug": "2026-12-08-gepardi-zoo-expozice",
+      "date": "2026-12-08",
+      "title": "Gepardi v ústecké zoo mají upravený výběh. Návštěvníci se na ně podívají z nové vyhlídky",
+      "lede": "Zoo ke Dni gepardů otevřela obnovený výběh se zázemím a vyhlídkou. Nové prvky má i expozice želv ostruhatých.",
+      "tag": "příroda",
+      "sources": [
+        "e-usti.cz"
+      ],
+      "reading_time": "1 min"
+    },
     {
       "slug": "2026-12-08-koncert-vanoce-pro-kocku",
       "date": "2026-12-08",
