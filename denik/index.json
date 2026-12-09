@@ -1,7 +1,51 @@
 {
-  "generated": "2026-12-09T07:13:01Z",
+  "generated": "2026-12-09T14:11:56Z",
   "description": "Seznam článků deníku. Aktualizuje AI (Claude Code nebo designér) při přidání článku. Každý článek je markdown v denik/clanky/YYYY-MM-DD-slug.md s frontmatterem. AI NESMÍ měnit nic mimo denik/.",
   "articles": [
+    {
+      "slug": "2026-12-09-dira-mirak-parkovani",
+      "date": "2026-12-09",
+      "title": "Z díry na Míráku má být nejdřív parkoviště, později třeba i kavárna. Odborník chce statický průzkum",
+      "lede": "Město chce hotovou spodní část Bloku 004 využít k parkování, kancelářskou budovu nestaví. Odborník žádá statický průzkum.",
+      "tag": "úřad",
+      "sources": [
+        "ustecky.denik.cz"
+      ],
+      "reading_time": "1 min"
+    },
+    {
+      "slug": "2026-12-09-vanocni-strom-ujep",
+      "date": "2026-12-09",
+      "title": "Nejhezčí vánoční strom na Ústecku stojí v kampusu UJEP. Postupuje do krajského kola",
+      "lede": "Strom v kampusu UJEP vyhrál okresní kolo ankety s 230 hlasy. Druhý skončil strom ve vozovně v Předlicích, krajské kolo začíná v pátek.",
+      "tag": "komunita",
+      "sources": [
+        "ustecky.denik.cz"
+      ],
+      "reading_time": "1 min"
+    },
+    {
+      "slug": "2026-12-09-kapr-chabarovice-ceny",
+      "date": "2026-12-09",
+      "title": "Kapr z chabařovických sádek podraží o pět korun. Předprodej začíná v pátek",
+      "lede": "Chabařovické sádky prodávají kapra za 115 a amura za 125 korun za kilo. Předprodej 11. prosince, hlavní prodej 20.–23. prosince.",
+      "tag": "komunita",
+      "sources": [
+        "ustecky.denik.cz"
+      ],
+      "reading_time": "1 min"
+    },
+    {
+      "slug": "2026-12-09-sbormistr-sindler-ujep",
+      "date": "2026-12-09",
+      "title": "Doktorand ústecké pedagogické fakulty Jaroslav Šindler získal cenu Sbormistr-junior",
+      "lede": "Unie českých pěveckých sborů ocenila doktoranda PF UJEP Jaroslava Šindlera. Cena patří sbormistrům do 35 let s přesahem za region.",
+      "tag": "lidé",
+      "sources": [
+        "ustecky.denik.cz"
+      ],
+      "reading_time": "1 min"
+    },
     {
       "slug": "2026-12-09-zachranari-skoly-prevence",
       "date": "2026-12-09",
