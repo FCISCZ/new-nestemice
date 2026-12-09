@@ -1,7 +1,29 @@
 {
-  "generated": "2026-12-08T14:13:41Z",
+  "generated": "2026-12-09T07:13:01Z",
   "description": "Seznam článků deníku. Aktualizuje AI (Claude Code nebo designér) při přidání článku. Každý článek je markdown v denik/clanky/YYYY-MM-DD-slug.md s frontmatterem. AI NESMÍ měnit nic mimo denik/.",
   "articles": [
+    {
+      "slug": "2026-12-09-zachranari-skoly-prevence",
+      "date": "2026-12-09",
+      "title": "Záchranáři jezdí za středoškoláky. Šest hodin první pomoci a příběhů ze zásahů",
+      "lede": "Krajská záchranka objíždí střední školy s preventivním projektem. Studenty učí první pomoc a některé inspiruje i k volbě studia.",
+      "tag": "lidé",
+      "sources": [
+        "e-usti.cz"
+      ],
+      "reading_time": "1 min"
+    },
+    {
+      "slug": "2026-12-09-cestovni-ruch-setkani",
+      "date": "2026-12-09",
+      "title": "Zoo, divadlo i Zubrnická železnice. Aktéři cestovního ruchu probrali sezónu a plány na rok 2027",
+      "lede": "V Informačním středisku města se sešli zástupci zoo, divadla, železnice i obce Tisá. Hodnotili sezónu a plánovali rok 2027.",
+      "tag": "úřad",
+      "sources": [
+        "usti.cz"
+      ],
+      "reading_time": "1 min"
+    },
     {
       "slug": "2026-12-08-trolejbus-lihova-tuzka",
       "date": "2026-12-08",
