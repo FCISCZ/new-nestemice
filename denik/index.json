@@ -1,7 +1,40 @@
 {
-  "generated": "2026-12-09T14:11:56Z",
+  "generated": "2026-12-10T07:13:40Z",
   "description": "Seznam článků deníku. Aktualizuje AI (Claude Code nebo designér) při přidání článku. Každý článek je markdown v denik/clanky/YYYY-MM-DD-slug.md s frontmatterem. AI NESMÍ měnit nic mimo denik/.",
   "articles": [
+    {
+      "slug": "2026-12-10-sibirska-tocna-uzavreni",
+      "date": "2026-12-10",
+      "title": "Točna Sibiřská bude od pondělí čtyři dny zavřená. Zastávka do centra se posune",
+      "lede": "Od 14. do 17. prosince bude točna Sibiřská zavřená kvůli opravě mostku. Zastávka směr centrum se posune pod točnu.",
+      "tag": "doprava",
+      "sources": [
+        "dpmul.cz"
+      ],
+      "reading_time": "1 min"
+    },
+    {
+      "slug": "2026-12-10-parkovani-severni-terasa",
+      "date": "2026-12-10",
+      "title": "Na Severní Terase přibude 90 parkovacích míst. Propojení ulic v Dobětících se odkládá",
+      "lede": "Rada schválila šikmé parkování v pěti ulicích Severní Terasy. Zakázku na propojení Poláčkovy a Brandtovy kvůli vadám zrušila.",
+      "tag": "úřad",
+      "sources": [
+        "e-usti.cz"
+      ],
+      "reading_time": "1 min"
+    },
+    {
+      "slug": "2026-12-10-stromy-strekovska-vyhlidka",
+      "date": "2026-12-10",
+      "title": "U Střekovské vyhlídky je dvě stě stromů v havarijním stavu. Na cestách hrozí pád větví",
+      "lede": "Průzkum na Malém Sedle odhalil asi 200 stromů v havarijním stavu. Na bočních cestách k vyhlídce hrozí pád větví.",
+      "tag": "příroda",
+      "sources": [
+        "e-usti.cz"
+      ],
+      "reading_time": "1 min"
+    },
     {
       "slug": "2026-12-09-dira-mirak-parkovani",
       "date": "2026-12-09",
