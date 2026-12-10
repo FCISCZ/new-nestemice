@@ -1,7 +1,51 @@
 {
-  "generated": "2026-12-10T07:13:40Z",
+  "generated": "2026-12-10T14:13:20Z",
   "description": "Seznam článků deníku. Aktualizuje AI (Claude Code nebo designér) při přidání článku. Každý článek je markdown v denik/clanky/YYYY-MM-DD-slug.md s frontmatterem. AI NESMÍ měnit nic mimo denik/.",
   "articles": [
+    {
+      "slug": "2026-12-10-hriste-nestemice-svatky",
+      "date": "2026-12-10",
+      "title": "Víceúčelové hřiště v Neštěmicích bude přes Vánoce zavřené",
+      "lede": "Úřad obvodu uzavře víceúčelové hřiště v Neštěmicích od 24. do 26. prosince. Znovu otevřené bude od neděle 27. prosince.",
+      "tag": "úřad",
+      "sources": [
+        "nestemice.eu"
+      ],
+      "reading_time": "1 min"
+    },
+    {
+      "slug": "2026-12-10-blok-004-parkoviste",
+      "date": "2026-12-10",
+      "title": "Z Bloku 004 na Mírovém náměstí má být podzemní parkoviště pro 58 aut",
+      "lede": "Městské služby začaly s přípravou garáže v Bloku 004. První etapa má stát do 12 milionů, nahoře by mohla být tržnice a toalety.",
+      "tag": "úřad",
+      "sources": [
+        "e-usti.cz"
+      ],
+      "reading_time": "2 min"
+    },
+    {
+      "slug": "2026-12-10-pozar-garaze-sklarska",
+      "date": "2026-12-10",
+      "title": "Ve Sklářské ulici znovu hořela zchátralá garáž. Hasiči tam nejsou poprvé",
+      "lede": "Ve čtvrtek ráno hořel odpad v opuštěné garáži ve Sklářské ulici. Hasiči upozorňují, že nezabezpečené ruiny je opakovaně zaměstnávají.",
+      "tag": "komunita",
+      "sources": [
+        "e-usti.cz"
+      ],
+      "reading_time": "1 min"
+    },
+    {
+      "slug": "2026-12-10-nezamestnanost-listopad",
+      "date": "2026-12-10",
+      "title": "Na Ústecku připadá na jedno volné místo téměř 17 uchazečů",
+      "lede": "Ústecko je třetím nejhorším okresem v zemi v počtu uchazečů na volné místo. V kraji je bez práce 40 834 lidí, o 2 515 víc než loni.",
+      "tag": "lidé",
+      "sources": [
+        "e-usti.cz"
+      ],
+      "reading_time": "1 min"
+    },
     {
       "slug": "2026-12-10-sibirska-tocna-uzavreni",
       "date": "2026-12-10",
