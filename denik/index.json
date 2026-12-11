@@ -1,7 +1,51 @@
 {
-  "generated": "2026-12-11T07:12:30Z",
+  "generated": "2026-12-11T14:13:28Z",
   "description": "Seznam článků deníku. Aktualizuje AI (Claude Code nebo designér) při přidání článku. Každý článek je markdown v denik/clanky/YYYY-MM-DD-slug.md s frontmatterem. AI NESMÍ měnit nic mimo denik/.",
   "articles": [
+    {
+      "slug": "2026-12-11-regiojet-jizdenky-linky",
+      "date": "2026-12-11",
+      "title": "Na pěti linkách v kraji jezdí od neděle RegioJet. Jízdenky DÚK platí dál, karty Českých drah ne",
+      "lede": "Linky U1, U3, U32, U51 a U54 přebírá RegioJet. Jízdenky DÚK platí dál, zákaznické karty ČD ne. Před pondělní cestou se vyplatí vše ověřit.",
+      "tag": "doprava",
+      "sources": [
+        "e-usti.cz"
+      ],
+      "reading_time": "1 min"
+    },
+    {
+      "slug": "2026-12-11-krizovy-system-kiss-skoly",
+      "date": "2026-12-11",
+      "title": "Krizový systém KISS mají všechny krajské střední školy. Kraj ho chce rozšířit i do sociálních služeb",
+      "lede": "Varovný systém KISS pokryl 50 krajských středních škol za 8,5 milionu. Kraj ho rozšíří do dalších škol a později do sociálních služeb.",
+      "tag": "úřad",
+      "sources": [
+        "e-usti.cz"
+      ],
+      "reading_time": "1 min"
+    },
+    {
+      "slug": "2026-12-11-krmivo-zoo-kyjev",
+      "date": "2026-12-11",
+      "title": "Ústecká zoo pomohla poslat téměř devět tun krmiva pro zvířata v Kyjevě",
+      "lede": "Zoo Praha s ústeckou a dalšími zahradami poslala do Kyjeva 8 970 kg granulí a zrní. Tamní zoo pečuje o 600 zachráněných zvířat.",
+      "tag": "příroda",
+      "sources": [
+        "e-usti.cz"
+      ],
+      "reading_time": "1 min"
+    },
+    {
+      "slug": "2026-12-11-primator-tchajwan-polovodice",
+      "date": "2026-12-11",
+      "title": "Primátor jednal s tchajwanskou delegací. Firma chystá v kraji logistické centrum pro polovodiče",
+      "lede": "Primátor Vohryzka přijal vedoucího tchajwanské kanceláře. Firma i-TRANS Global chystá v kraji logistiku pro polovodiče a laboratoř s UJEP.",
+      "tag": "úřad",
+      "sources": [
+        "usti.cz"
+      ],
+      "reading_time": "2 min"
+    },
     {
       "slug": "2026-12-11-uzavirka-benesuv-most-vikend",
       "date": "2026-12-11",
