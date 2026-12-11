@@ -1,7 +1,40 @@
 {
-  "generated": "2026-12-10T14:13:20Z",
+  "generated": "2026-12-11T07:12:30Z",
   "description": "Seznam článků deníku. Aktualizuje AI (Claude Code nebo designér) při přidání článku. Každý článek je markdown v denik/clanky/YYYY-MM-DD-slug.md s frontmatterem. AI NESMÍ měnit nic mimo denik/.",
   "articles": [
+    {
+      "slug": "2026-12-11-uzavirka-benesuv-most-vikend",
+      "date": "2026-12-11",
+      "title": "Pod Benešovým mostem se o víkendu zavře silnice I/30. Objížďka vede přes D8 a Trmice",
+      "lede": "Přístavní ulice pod opravovaným Benešovým mostem bude zavřená od soboty 6:00 do neděle 20:00. Objížďka vede městem, přes D8 a Trmice.",
+      "tag": "doprava",
+      "sources": [
+        "e-usti.cz"
+      ],
+      "reading_time": "1 min"
+    },
+    {
+      "slug": "2026-12-11-opily-ridic-pivovarska",
+      "date": "2026-12-11",
+      "title": "Kamera zachytila muže, jak z baru usedá za volant. Nadýchal přes dvě promile",
+      "lede": "Operátor kamer viděl muže vycházet z baru v Pivovarské a sedat do auta. Strážníci ho zastavili ve Velké Hradební, nadýchal 2,09 promile.",
+      "tag": "úřad",
+      "sources": [
+        "e-usti.cz"
+      ],
+      "reading_time": "1 min"
+    },
+    {
+      "slug": "2026-12-11-stipendium-lekari-kz",
+      "date": "2026-12-11",
+      "title": "Krajská zdravotní nabízí medikům 200 tisíc korun. Za tři roky práce v jejích nemocnicích",
+      "lede": "Studenti šestých ročníků medicíny mohou získat 200 tisíc korun, když pak tři roky odpracují v nemocnici Krajské zdravotní. Žádosti do konce března.",
+      "tag": "lidé",
+      "sources": [
+        "e-usti.cz"
+      ],
+      "reading_time": "2 min"
+    },
     {
       "slug": "2026-12-10-hriste-nestemice-svatky",
       "date": "2026-12-10",
