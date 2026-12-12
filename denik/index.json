@@ -1,7 +1,41 @@
 {
-  "generated": "2026-12-11T14:13:28Z",
+  "generated": "2026-12-12T07:13:34Z",
   "description": "Seznam článků deníku. Aktualizuje AI (Claude Code nebo designér) při přidání článku. Každý článek je markdown v denik/clanky/YYYY-MM-DD-slug.md s frontmatterem. AI NESMÍ měnit nic mimo denik/.",
   "articles": [
+    {
+      "slug": "2026-12-12-sokol-dobyti-polu",
+      "date": "2026-12-12",
+      "title": "Sokolové hrají Cimrmana. Na Střekově mají premiéru Dobytí severního pólu",
+      "lede": "Ústecký Sokol s Oblastním muzeem uvádí v sobotu v 19 hodin v sále Šichtovka ochotnické Dobytí severního pólu. Vstupné 150 korun.",
+      "tag": "kultura",
+      "sources": [
+        "ustecky.denik.cz",
+        "sokol-ul.cz"
+      ],
+      "reading_time": "1 min"
+    },
+    {
+      "slug": "2026-12-12-fotograf-slavik-ocenen",
+      "date": "2026-12-12",
+      "title": "Ústecký fotograf Petr Slavík je fotografem roku v kategorii divoké přírody",
+      "lede": "Snímek lvů a levhartího mláděte z botswanského Chobe vynesl Petru Slavíkovi titul v soutěži reFocus Awards – World Photo Annual 2026.",
+      "tag": "lidé",
+      "sources": [
+        "ustecky.denik.cz"
+      ],
+      "reading_time": "1 min"
+    },
+    {
+      "slug": "2026-12-12-hoax-placici-dite",
+      "date": "2026-12-12",
+      "title": "Plačící dítě jako past na únos? Řetězová zpráva, která straší i na Ústecku, je starý hoax",
+      "lede": "Varování před únosci, kteří lákají lidi na plačící děti, koluje znovu i na Ústecku. Policie žádný takový případ neeviduje.",
+      "tag": "komunita",
+      "sources": [
+        "ustecky.denik.cz"
+      ],
+      "reading_time": "2 min"
+    },
     {
       "slug": "2026-12-11-regiojet-jizdenky-linky",
       "date": "2026-12-11",
