@@ -1,7 +1,40 @@
 {
-  "generated": "2026-12-12T07:13:34Z",
+  "generated": "2026-12-12T14:14:41Z",
   "description": "Seznam článků deníku. Aktualizuje AI (Claude Code nebo designér) při přidání článku. Každý článek je markdown v denik/clanky/YYYY-MM-DD-slug.md s frontmatterem. AI NESMÍ měnit nic mimo denik/.",
   "articles": [
+    {
+      "slug": "2026-12-12-tomasova-stardance-finale",
+      "date": "2026-12-12",
+      "title": "Herečka ústeckého Činoheráku Luciana Tomášová tančí v sobotu ve finále StarDance",
+      "lede": "Členka souboru Činoherního studia postoupila s Robinem Ondráčkem do finále StarDance. V neděli už hraje v Ústí v Pipi Dlouhé punčoše.",
+      "tag": "lidé",
+      "sources": [
+        "ustecky.denik.cz"
+      ],
+      "reading_time": "1 min"
+    },
+    {
+      "slug": "2026-12-12-zoo-projekty-eib",
+      "date": "2026-12-12",
+      "title": "Noční Madagaskar, Konžský prales i geotermální vytápění. Zoo představila devět projektů na úvěr od EIB",
+      "lede": "Ústecká zoo veřejně představila devět projektů financovaných úvěrem Evropské investiční banky. Nové expozice, vstup i úspory energie a vody.",
+      "tag": "příroda",
+      "sources": [
+        "zoousti.cz"
+      ],
+      "reading_time": "1 min"
+    },
+    {
+      "slug": "2026-12-12-vichr-hasici-zasahy",
+      "date": "2026-12-12",
+      "title": "Vichr v noci na pátek lámal stromy. Hasiči v kraji vyjeli za čtyři hodiny téměř třicetkrát",
+      "lede": "Silný vítr shazoval stromy a větve hlavně v Českém středohoří. Nejdelší zásah byl v Čermné, kde strom ohrožoval rodinný dům.",
+      "tag": "příroda",
+      "sources": [
+        "cnn.iprima.cz"
+      ],
+      "reading_time": "1 min"
+    },
     {
       "slug": "2026-12-12-sokol-dobyti-polu",
       "date": "2026-12-12",
