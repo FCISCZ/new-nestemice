@@ -1,7 +1,29 @@
 {
-  "generated": "2026-12-12T14:14:41Z",
+  "generated": "2026-12-13T07:12:57Z",
   "description": "Seznam článků deníku. Aktualizuje AI (Claude Code nebo designér) při přidání článku. Každý článek je markdown v denik/clanky/YYYY-MM-DD-slug.md s frontmatterem. AI NESMÍ měnit nic mimo denik/.",
   "articles": [
+    {
+      "slug": "2026-12-13-slovan-derby-plysaci",
+      "date": "2026-12-13",
+      "title": "Slovan prohrál vánoční derby s Děčínem po prodloužení. Fanoušci hodili na led přes tisíc plyšáků pro nemocnici",
+      "lede": "Ústečtí hokejisté podlehli Děčínu 3:4 po prodloužení. Diváci poslali na led 1 101 plyšáků pro dětské oddělení Masarykovy nemocnice.",
+      "tag": "sport",
+      "sources": [
+        "ustecky.denik.cz"
+      ],
+      "reading_time": "1 min"
+    },
+    {
+      "slug": "2026-12-13-nehody-hasici-petrovice",
+      "date": "2026-12-13",
+      "title": "Sobota na silnicích. Hasiči zasahovali u nehod na D8, v Petrovicích i u auta v potoce",
+      "lede": "Srážka na D8 u Lovosic, auto v potoce na Teplicku a zraněný při nehodě v Petrovicích. Hasiči pak odvezli řidiče čekat do tepla.",
+      "tag": "doprava",
+      "sources": [
+        "ustecky.denik.cz"
+      ],
+      "reading_time": "1 min"
+    },
     {
       "slug": "2026-12-12-tomasova-stardance-finale",
       "date": "2026-12-12",
