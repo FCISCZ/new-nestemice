@@ -1,7 +1,40 @@
 {
-  "generated": "2026-12-14T07:13:25Z",
+  "generated": "2026-12-14T14:12:56Z",
   "description": "Seznam článků deníku. Aktualizuje AI (Claude Code nebo designér) při přidání článku. Každý článek je markdown v denik/clanky/YYYY-MM-DD-slug.md s frontmatterem. AI NESMÍ měnit nic mimo denik/.",
   "articles": [
+    {
+      "slug": "2026-12-14-rozpocet-kraje-2027",
+      "date": "2026-12-14",
+      "title": "Kraj schválil rozpočet na rok 2027. Hospodařit bude s 33,5 miliardy, nejvíc jde do škol",
+      "lede": "Ústecký kraj utratí příští rok 33,5 miliardy. Nejvíc jde do školství a dopravy, investice míří i na mosty v Ústí.",
+      "tag": "úřad",
+      "sources": [
+        "e-usti.cz"
+      ],
+      "reading_time": "1 min"
+    },
+    {
+      "slug": "2026-12-14-eras-kycel-nemocnice",
+      "date": "2026-12-14",
+      "title": "Po výměně kyčle na nohou za pět hodin. Masarykova nemocnice zkracuje rekonvalescenci",
+      "lede": "Ortopedie Masarykovy nemocnice staví pacienty na nohy pár hodin po operaci. Kratší pobyt zkracuje i čekací lhůty.",
+      "tag": "lidé",
+      "sources": [
+        "e-usti.cz"
+      ],
+      "reading_time": "1 min"
+    },
+    {
+      "slug": "2026-12-14-lucie-bila-koncert",
+      "date": "2026-12-14",
+      "title": "Lucie Bílá zpívá dnes večer v Domě kultury. Doprovodí ji sbor Boni Pueri",
+      "lede": "Vánoční koncert Lucie Bílé se sborem Boni Pueri a Petrem Maláskem začíná v pondělí v 19 hodin v Domě kultury.",
+      "tag": "kultura",
+      "sources": [
+        "e-usti.cz"
+      ],
+      "reading_time": "1 min"
+    },
     {
       "slug": "2026-12-14-kontaktni-mista-bydleni",
       "date": "2026-12-14",
