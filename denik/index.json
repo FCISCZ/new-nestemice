@@ -1,7 +1,29 @@
 {
-  "generated": "2026-12-13T14:13:13Z",
+  "generated": "2026-12-14T07:13:25Z",
   "description": "Seznam článků deníku. Aktualizuje AI (Claude Code nebo designér) při přidání článku. Každý článek je markdown v denik/clanky/YYYY-MM-DD-slug.md s frontmatterem. AI NESMÍ měnit nic mimo denik/.",
   "articles": [
+    {
+      "slug": "2026-12-14-kontaktni-mista-bydleni",
+      "date": "2026-12-14",
+      "title": "Hrozí vám ztráta bydlení? Poradí kontaktní místo na magistrátu",
+      "lede": "Kontaktní místa pro bydlení radí s hledáním bytu, dluhy i úřady. Pro Ústecko je první zastávkou magistrát, dál Úřad práce.",
+      "tag": "úřad",
+      "sources": [
+        "e-usti.cz"
+      ],
+      "reading_time": "1 min"
+    },
+    {
+      "slug": "2026-12-14-utulky-vanocni-sbirka",
+      "date": "2026-12-14",
+      "title": "Dárek pod stromeček pro útulek. V ústeckých prodejnách běží sbírka pro zvířata v nouzi",
+      "lede": "Do konce roku lze v prodejnách koupit krmivo či pelíšek ze seznamu přání útulků. V Ústí jdou dary do Řepnice, Třebušína a zoo.",
+      "tag": "komunita",
+      "sources": [
+        "e-usti.cz"
+      ],
+      "reading_time": "1 min"
+    },
     {
       "slug": "2026-12-13-stardance-tomasova-treti",
       "date": "2026-12-13",
