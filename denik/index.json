@@ -1,7 +1,40 @@
 {
-  "generated": "2026-12-14T14:12:56Z",
+  "generated": "2026-12-15T07:12:40Z",
   "description": "Seznam článků deníku. Aktualizuje AI (Claude Code nebo designér) při přidání článku. Každý článek je markdown v denik/clanky/YYYY-MM-DD-slug.md s frontmatterem. AI NESMÍ měnit nic mimo denik/.",
   "articles": [
+    {
+      "slug": "2026-12-15-hasici-mojzir-dotace",
+      "date": "2026-12-15",
+      "title": "Hasiči z Mojžíře mají nové vybavení k dýchacím přístrojům. Pomohla dotace kraje",
+      "lede": "Kraj poslal Neštěmicím 142 tisíc korun. Dobrovolní hasiči z Mojžíře za ně mají nové láhve, zorníky a opravené dýchací přístroje.",
+      "tag": "úřad",
+      "sources": [
+        "nestemice.eu"
+      ],
+      "reading_time": "1 min"
+    },
+    {
+      "slug": "2026-12-15-vratka-jizdenky-kraj",
+      "date": "2026-12-15",
+      "title": "Kraj dál vrací polovinu ceny zvýhodněných jízdenek DÚK. Žádat jde i zpětně",
+      "lede": "Děti, studenti a senioři dostanou dál zpět polovinu ceny časových jízdenek DÚK. Příspěvek poběží nejdéle do konce roku 2027.",
+      "tag": "doprava",
+      "sources": [
+        "e-usti.cz"
+      ],
+      "reading_time": "1 min"
+    },
+    {
+      "slug": "2026-12-15-magistrat-23-prosince",
+      "date": "2026-12-15",
+      "title": "Magistrát bude 23. prosince otevřený jen do poledne",
+      "lede": "Ve středu 23. prosince přijímá ústecký magistrát veřejnost jen do 12 hodin. Kdo měl objednaný odpolední termín, dostane jiný.",
+      "tag": "úřad",
+      "sources": [
+        "usti.cz"
+      ],
+      "reading_time": "1 min"
+    },
     {
       "slug": "2026-12-14-rozpocet-kraje-2027",
       "date": "2026-12-14",
