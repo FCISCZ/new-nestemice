@@ -1,7 +1,51 @@
 {
-  "generated": "2026-12-15T07:12:40Z",
+  "generated": "2026-12-15T14:12:47Z",
   "description": "Seznam článků deníku. Aktualizuje AI (Claude Code nebo designér) při přidání článku. Každý článek je markdown v denik/clanky/YYYY-MM-DD-slug.md s frontmatterem. AI NESMÍ měnit nic mimo denik/.",
   "articles": [
+    {
+      "slug": "2026-12-15-viroza-epidemie-kraj",
+      "date": "2026-12-15",
+      "title": "Chřipka a covid v kraji přibývají. Okres Ústí překročil epidemický práh, viróza má první oběť",
+      "lede": "Epidemický práh padl na Ústecku, Děčínsku a Chomutovsku. Převažuje chřipka A a covid, jeden vážně nemocný pacient zemřel.",
+      "tag": "komunita",
+      "sources": [
+        "e-usti.cz"
+      ],
+      "reading_time": "1 min"
+    },
+    {
+      "slug": "2026-12-15-nemocnice-navstevy-rousky",
+      "date": "2026-12-15",
+      "title": "Na návštěvu do nemocnice s rouškou a nejvýš na půl hodiny. Krajská zdravotní vydala doporučení",
+      "lede": "Roušku po celou návštěvu, nejvýš dva dospělí a 30 minut, děti do 15 let raději ne. Nejde o zákaz, ale o prevenci před Vánoci.",
+      "tag": "komunita",
+      "sources": [
+        "e-usti.cz"
+      ],
+      "reading_time": "1 min"
+    },
+    {
+      "slug": "2026-12-15-ciro-na-duchod-trhy",
+      "date": "2026-12-15",
+      "title": "Na vánočních trzích na Lidickém náměstí dnes hraje Číro na důchod",
+      "lede": "Trio Vladimíra Václavka, Jany Vébrové a Petra Tichého zahraje v úterý od 18 hodin na Lidickém náměstí. Vstup zdarma.",
+      "tag": "kultura",
+      "sources": [
+        "e-usti.cz"
+      ],
+      "reading_time": "1 min"
+    },
+    {
+      "slug": "2026-12-15-dotace-kraje-2027",
+      "date": "2026-12-15",
+      "title": "Kraj schválil dotační programy na rok 2027. Žádosti se začnou podávat v polovině ledna",
+      "lede": "Sport, volný čas, památky, odpady i voda. Kraj zveřejnil programy na rok 2027, sportovní kluby mají na žádost jen dva týdny v lednu.",
+      "tag": "úřad",
+      "sources": [
+        "e-usti.cz"
+      ],
+      "reading_time": "2 min"
+    },
     {
       "slug": "2026-12-15-hasici-mojzir-dotace",
       "date": "2026-12-15",
