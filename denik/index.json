@@ -1,7 +1,40 @@
 {
-  "generated": "2026-12-15T14:12:47Z",
+  "generated": "2026-12-16T07:12:25Z",
   "description": "Seznam článků deníku. Aktualizuje AI (Claude Code nebo designér) při přidání článku. Každý článek je markdown v denik/clanky/YYYY-MM-DD-slug.md s frontmatterem. AI NESMÍ měnit nic mimo denik/.",
   "articles": [
+    {
+      "slug": "2026-12-16-zruseni-obvodu-schvaleno",
+      "date": "2026-12-16",
+      "title": "Zastupitelé schválili zrušení obvodů. V Neštěmicích se chystá sběr podpisů pro referendum",
+      "lede": "Obvody mají zaniknout k 30. dubnu 2027. Odpůrci mají na podání návrhu na místní referendum čas do 14. ledna.",
+      "tag": "úřad",
+      "sources": [
+        "ustecky.denik.cz"
+      ],
+      "reading_time": "2 min"
+    },
+    {
+      "slug": "2026-12-16-odpad-poplatek-sluzby",
+      "date": "2026-12-16",
+      "title": "Za odpad od ledna o deset korun měsíčně víc. Město slibuje úklid u kontejnerů a svoz objemného odpadu",
+      "lede": "Poplatek stoupne na 840 korun ročně. Svozová firma musí uklízet kolem nádob, objemný odpad se vrátí do čtvrtí.",
+      "tag": "úřad",
+      "sources": [
+        "usti.cz"
+      ],
+      "reading_time": "2 min"
+    },
+    {
+      "slug": "2026-12-16-kniha-marianka-krest",
+      "date": "2026-12-16",
+      "title": "Kniha o Mariánské skále vychází znovu. Křest bude 22. prosince v informačním středisku",
+      "lede": "Rozšířené vydání knihy Mariánka / Marienberg pokřtí 22. prosince autor Petr Karlíček. Vstup zdarma.",
+      "tag": "kultura",
+      "sources": [
+        "usti.cz"
+      ],
+      "reading_time": "1 min"
+    },
     {
       "slug": "2026-12-15-viroza-epidemie-kraj",
       "date": "2026-12-15",
