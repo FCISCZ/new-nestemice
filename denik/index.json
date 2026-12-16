@@ -1,7 +1,51 @@
 {
-  "generated": "2026-12-16T07:12:25Z",
+  "generated": "2026-12-16T14:12:09Z",
   "description": "Seznam článků deníku. Aktualizuje AI (Claude Code nebo designér) při přidání článku. Každý článek je markdown v denik/clanky/YYYY-MM-DD-slug.md s frontmatterem. AI NESMÍ měnit nic mimo denik/.",
   "articles": [
+    {
+      "slug": "2026-12-16-tomkova-radni-kraje",
+      "date": "2026-12-16",
+      "title": "Neštěmická starostka Yveta Tomková je novou krajskou radní. Převzala sociálně vyloučené lokality",
+      "lede": "Krajští zastupitelé zvolili neštěmickou starostku do rady kraje. Po Marku Hrvolovi převzala sociálně vyloučené lokality.",
+      "tag": "úřad",
+      "sources": [
+        "ustecky.denik.cz"
+      ],
+      "reading_time": "1 min"
+    },
+    {
+      "slug": "2026-12-16-kapr-prodej-usti",
+      "date": "2026-12-16",
+      "title": "Kde koupit živého kapra. Prodej startuje 18. prosince, i v Krásném Březně",
+      "lede": "Veterináři zveřejnili místa prodeje živých ryb. Nejblíž Neštěmicím je Penny v Krásném Březně, od 18. do 24. prosince.",
+      "tag": "komunita",
+      "sources": [
+        "ustecky.denik.cz"
+      ],
+      "reading_time": "1 min"
+    },
+    {
+      "slug": "2026-12-16-turnaj-sluneta-barborka",
+      "date": "2026-12-16",
+      "title": "Vánoční turnaj na Slunetě pomůže Barborce k novému vozíku",
+      "lede": "Benefiční fotbalový turnaj na Štěpána na Slunetě vybírá na elektrický vozík pro Barborku se spinální svalovou atrofií.",
+      "tag": "sport",
+      "sources": [
+        "ustecky.denik.cz"
+      ],
+      "reading_time": "1 min"
+    },
+    {
+      "slug": "2026-12-16-hymna-usti-luftner",
+      "date": "2026-12-16",
+      "title": "Ústí má novou hymnu. Petr Lüftner ji městu daroval i s videoklipem",
+      "lede": "Písničkář Petr Lüftner věnoval městu píseň Hymna Ústí s videoklipem, na kterém pracoval přes rok.",
+      "tag": "kultura",
+      "sources": [
+        "ustecky.denik.cz"
+      ],
+      "reading_time": "1 min"
+    },
     {
       "slug": "2026-12-16-zruseni-obvodu-schvaleno",
       "date": "2026-12-16",
