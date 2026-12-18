@@ -1,7 +1,40 @@
 {
-  "generated": "2026-12-17T14:12:43Z",
+  "generated": "2026-12-18T07:13:10Z",
   "description": "Seznam článků deníku. Aktualizuje AI (Claude Code nebo designér) při přidání článku. Každý článek je markdown v denik/clanky/YYYY-MM-DD-slug.md s frontmatterem. AI NESMÍ měnit nic mimo denik/.",
   "articles": [
+    {
+      "slug": "2026-12-18-referendum-termin-vanoce",
+      "date": "2026-12-18",
+      "title": "Lhůta pro referenda o obvodech vyšla na Vánoce. Primátor tvrdí, že to nebyl záměr",
+      "lede": "Na referenda o obvodech je jen 30 dní přes svátky. Primátor Vohryzka odklad odmítá, neštěmická starostka Tomková termín kritizuje.",
+      "tag": "úřad",
+      "sources": [
+        "ustecky.denik.cz"
+      ],
+      "reading_time": "1 min"
+    },
+    {
+      "slug": "2026-12-18-tarif-duk-2027",
+      "date": "2026-12-18",
+      "title": "Od ledna se mění tarif DÚK. Jízdenky do příměstských zón zdraží o korunu",
+      "lede": "Od 1. ledna podraží 60minutové jízdenky z Ústí do zón 121, 122 a 784 o korunu. Nové jízdenky v prodeji od 21. prosince.",
+      "tag": "doprava",
+      "sources": [
+        "dpmul.cz"
+      ],
+      "reading_time": "1 min"
+    },
+    {
+      "slug": "2026-12-18-platba-kartou-mhd",
+      "date": "2026-12-18",
+      "title": "Platba kartou v MHD může zlobit. Hlavně v trolejbusech u zadních dveří",
+      "lede": "Některé terminály v ústecké MHD mají technické potíže. Když nefunguje čtečka u zadních dveří, je možné zaplatit u řidiče.",
+      "tag": "doprava",
+      "sources": [
+        "dpmul.cz"
+      ],
+      "reading_time": "1 min"
+    },
     {
       "slug": "2026-12-17-vyroci-dalnice-d8",
       "date": "2026-12-17",
