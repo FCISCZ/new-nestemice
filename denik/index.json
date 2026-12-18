@@ -1,7 +1,40 @@
 {
-  "generated": "2026-12-18T07:13:10Z",
+  "generated": "2026-12-18T14:12:44Z",
   "description": "Seznam článků deníku. Aktualizuje AI (Claude Code nebo designér) při přidání článku. Každý článek je markdown v denik/clanky/YYYY-MM-DD-slug.md s frontmatterem. AI NESMÍ měnit nic mimo denik/.",
   "articles": [
+    {
+      "slug": "2026-12-18-umo-vanocni-hodiny",
+      "date": "2026-12-18",
+      "title": "Neštěmický úřad bude 23. prosince otevřený do poledne, na Silvestra zavřeno",
+      "lede": "Úřad obvodu Neštěmice upravil provoz o svátcích. Ve středu 23. prosince úřaduje od 8 do 12 hodin, 31. prosince bude zavřeno.",
+      "tag": "úřad",
+      "sources": [
+        "nestemice.eu"
+      ],
+      "reading_time": "1 min"
+    },
+    {
+      "slug": "2026-12-18-katalog-fauna-mesta",
+      "date": "2026-12-18",
+      "title": "Město zveřejnilo katalog Fauna Ústí nad Labem. Lidé mohou přispět vlastními nálezy",
+      "lede": "Zoolog Václav Vysoký zmapoval živočichy ve 26 katastrech města. Katalog je ke stažení a magistrát sbírá další nálezy.",
+      "tag": "příroda",
+      "sources": [
+        "usti.cz"
+      ],
+      "reading_time": "2 min"
+    },
+    {
+      "slug": "2026-12-18-na-rychte-zprosteni",
+      "date": "2026-12-18",
+      "title": "Soud zprostil provozovatele restaurace Na Rychtě obžaloby z dotačního podvodu",
+      "lede": "Krajský soud zprostil podnikatele obžaloby kvůli dotaci 25 milionů na hotel a pivovar v centru. Rozsudek není pravomocný.",
+      "tag": "lidé",
+      "sources": [
+        "ustecky.denik.cz"
+      ],
+      "reading_time": "2 min"
+    },
     {
       "slug": "2026-12-18-referendum-termin-vanoce",
       "date": "2026-12-18",
