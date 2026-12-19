@@ -1,7 +1,51 @@
 {
-  "generated": "2026-12-19T07:13:34Z",
+  "generated": "2026-12-19T14:12:07Z",
   "description": "Seznam článků deníku. Aktualizuje AI (Claude Code nebo designér) při přidání článku. Každý článek je markdown v denik/clanky/YYYY-MM-DD-slug.md s frontmatterem. AI NESMÍ měnit nic mimo denik/.",
   "articles": [
+    {
+      "slug": "2026-12-19-neuroll-krest-alba",
+      "date": "2026-12-19",
+      "title": "Ústecký punkrock na desce. Kapela Neuroll dnes v Bedně křtí debutové album Volá Ústí",
+      "lede": "Punkrockoví Neuroll křtí v sobotu od 19 hodin v Bedně album Volá Ústí s deseti písněmi o životě na sídlištích. Hrají i Louty a Brajgl.",
+      "tag": "kultura",
+      "sources": [
+        "e-usti.cz"
+      ],
+      "reading_time": "1 min"
+    },
+    {
+      "slug": "2026-12-19-masopust-usti-leden",
+      "date": "2026-12-19",
+      "title": "Masopust v centru Ústí bude v sobotu 16. ledna. Průvod masek, zabijačka a cesta chleba pro děti",
+      "lede": "Průvod masek vyrazí v 11.15 z Lidického náměstí. Na Kostelním náměstí čekají zabijačkové dobroty, soutěže a cesta chleba. Vstup zdarma.",
+      "tag": "kultura",
+      "sources": [
+        "e-usti.cz"
+      ],
+      "reading_time": "1 min"
+    },
+    {
+      "slug": "2026-12-19-robotika-rakovina-konecniku",
+      "date": "2026-12-19",
+      "title": "Masarykova nemocnice je centrem pro léčbu rakoviny konečníku. Většinu operací dělá s robotem",
+      "lede": "Ústecká chirurgie získala statut centra pro nádory konečníku. Ročně provede asi 60 operací, devět z deseti s robotem da Vinci.",
+      "tag": "lidé",
+      "sources": [
+        "e-usti.cz"
+      ],
+      "reading_time": "2 min"
+    },
+    {
+      "slug": "2026-12-19-straznici-pomoc-seniorum",
+      "date": "2026-12-19",
+      "title": "Strážníci doprovodili domů zmatenou seniorku z pošty a pomohli dalším starším lidem",
+      "lede": "Žena přišla na poštu v županu pro důchod, který tam už nepobírá. Strážníci ji doprovodili domů a pomohli i dvěma dalším seniorům.",
+      "tag": "lidé",
+      "sources": [
+        "e-usti.cz"
+      ],
+      "reading_time": "1 min"
+    },
     {
       "slug": "2026-12-19-betlemske-svetlo-usti",
       "date": "2026-12-19",
