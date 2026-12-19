@@ -1,7 +1,40 @@
 {
-  "generated": "2026-12-18T14:12:44Z",
+  "generated": "2026-12-19T07:13:34Z",
   "description": "Seznam článků deníku. Aktualizuje AI (Claude Code nebo designér) při přidání článku. Každý článek je markdown v denik/clanky/YYYY-MM-DD-slug.md s frontmatterem. AI NESMÍ měnit nic mimo denik/.",
   "articles": [
+    {
+      "slug": "2026-12-19-betlemske-svetlo-usti",
+      "date": "2026-12-19",
+      "title": "Betlémské světlo dorazilo do Ústí. Vyzvednout si ho jde v kostele se šikmou věží až do Štědrého dne",
+      "lede": "Skauti přivezli plamínek do Ústí v sobotu. K vyzvednutí je v kostele Nanebevzetí Panny Marie do 24. prosince, 23. prosince i na Severní Terase.",
+      "tag": "komunita",
+      "sources": [
+        "ustecky.denik.cz"
+      ],
+      "reading_time": "1 min"
+    },
+    {
+      "slug": "2026-12-19-pam-pam-soud",
+      "date": "2026-12-19",
+      "title": "Soud vinil majitele pizzerie Pam Pam z požáru od svíček. Podnikatel se brání, případ půjde k hlavnímu líčení",
+      "lede": "Trestní příkaz ukládá majiteli pizzerie na Severní Terase pokutu a náhradu milionové škody. Ten podal odpor, rozhodne hlavní líčení.",
+      "tag": "lidé",
+      "sources": [
+        "ustecky.denik.cz"
+      ],
+      "reading_time": "1 min"
+    },
+    {
+      "slug": "2026-12-19-slovan-derby-most",
+      "date": "2026-12-19",
+      "title": "Slovan doma porazil Most 5:2 a ukončil sérii proher. V sobotu hraje v Písku o poslední příčky",
+      "lede": "Ústečtí hokejisté vyhráli poslední domácí zápas roku. Dvakrát skóroval Gengel, rok Slovan zakončí v sobotu v Písku.",
+      "tag": "sport",
+      "sources": [
+        "ustecky.denik.cz"
+      ],
+      "reading_time": "1 min"
+    },
     {
       "slug": "2026-12-18-umo-vanocni-hodiny",
       "date": "2026-12-18",
