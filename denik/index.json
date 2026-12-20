@@ -1,7 +1,40 @@
 {
-  "generated": "2026-12-19T14:12:07Z",
+  "generated": "2026-12-20T07:13:26Z",
   "description": "Seznam článků deníku. Aktualizuje AI (Claude Code nebo designér) při přidání článku. Každý článek je markdown v denik/clanky/YYYY-MM-DD-slug.md s frontmatterem. AI NESMÍ měnit nic mimo denik/.",
   "articles": [
+    {
+      "slug": "2026-12-20-ztraty-nalezy-usti",
+      "date": "2026-12-20",
+      "title": "Peněženka s kartou, telefony i batoh s nářadím. Na ústeckém magistrátu čekají nálezy na majitele",
+      "lede": "Na ztráty a nálezy magistrátu dorazily telefony, hotovost i peněženka s kartou. Majitelé se mohou hlásit v kanceláři 253.",
+      "tag": "úřad",
+      "sources": [
+        "e-usti.cz"
+      ],
+      "reading_time": "2 min"
+    },
+    {
+      "slug": "2026-12-20-neckar-detstvi-usti",
+      "date": "2026-12-20",
+      "title": "Václav Neckář prožil dětství v Ústí. Zpíval s bratrem na balkoně a v deseti letech v Othellovi",
+      "lede": "Rodiče pracovali v ústeckém divadle, malý Václav tu zpíval v Othellovi a hrál volejbal. Od roku 2003 je čestným občanem Ústí.",
+      "tag": "lidé",
+      "sources": [
+        "e-usti.cz"
+      ],
+      "reading_time": "2 min"
+    },
+    {
+      "slug": "2026-12-20-narnie-tisa-neznabohy",
+      "date": "2026-12-20",
+      "title": "Narnie u Ústí. Hollywood natáčel v Tiských stěnách a bitvu u Neznaboh",
+      "lede": "Letopisy Narnie se točily v Tiských stěnách a u Neznaboh. Ústečané viděli první díl v Hraničáři týden před celostátní premiérou.",
+      "tag": "kultura",
+      "sources": [
+        "e-usti.cz"
+      ],
+      "reading_time": "2 min"
+    },
     {
       "slug": "2026-12-19-neuroll-krest-alba",
       "date": "2026-12-19",
