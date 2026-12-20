@@ -1,7 +1,51 @@
 {
-  "generated": "2026-12-20T07:13:26Z",
+  "generated": "2026-12-20T14:14:16Z",
   "description": "Seznam článků deníku. Aktualizuje AI (Claude Code nebo designér) při přidání článku. Každý článek je markdown v denik/clanky/YYYY-MM-DD-slug.md s frontmatterem. AI NESMÍ měnit nic mimo denik/.",
   "articles": [
+    {
+      "slug": "2026-12-20-mhd-vanocni-provoz",
+      "date": "2026-12-20",
+      "title": "MHD o svátcích. Na Štědrý den jezdí do sedmi večer, na Silvestra do devíti, pak noční linky",
+      "lede": "Přes svátky platí víkendové jízdní řády. Na Štědrý den provoz končí v 19, na Silvestra ve 21 hodin. Od 4. ledna běžný provoz.",
+      "tag": "doprava",
+      "sources": [
+        "dpmul.cz"
+      ],
+      "reading_time": "2 min"
+    },
+    {
+      "slug": "2026-12-20-pyrotechnika-silvestr-pravidla",
+      "date": "2026-12-20",
+      "title": "Přísnější pravidla pro silvestrovskou pyrotechniku. Za dva roky zranila v kraji 19 lidí",
+      "lede": "Ve stáncích jen kategorie F1, F2 až od 18 let, na F3 odborná způsobilost. E-shopy musí ověřovat věk, výdejní boxy jsou zakázané.",
+      "tag": "úřad",
+      "sources": [
+        "e-usti.cz"
+      ],
+      "reading_time": "2 min"
+    },
+    {
+      "slug": "2026-12-20-resslovka-ms-cina",
+      "date": "2026-12-20",
+      "title": "Fotbalisté z Resslovky hráli v Číně na mistrovství světa škol. Dva jsou z Českého lva Neštěmice",
+      "lede": "Ústecká průmyslovka skončila 17. z 33 týmů. Proti Číně hrála před 19 tisíci diváky, v kádru byli i dva hráči z Neštěmic.",
+      "tag": "sport",
+      "sources": [
+        "e-usti.cz"
+      ],
+      "reading_time": "1 min"
+    },
+    {
+      "slug": "2026-12-20-bok-pout-rim",
+      "date": "2026-12-20",
+      "title": "Pěšky do Říma ve čtyřicetistupňovém vedru. Marián Bok uzavřel letošní cestovatelské přednášky",
+      "lede": "Čtrnáct dní po Via Francigena, 35 kilometrů denně, blesk i stádo divočáků. Další přednáška bude 13. ledna o Panamě.",
+      "tag": "kultura",
+      "sources": [
+        "usti.cz"
+      ],
+      "reading_time": "1 min"
+    },
     {
       "slug": "2026-12-20-ztraty-nalezy-usti",
       "date": "2026-12-20",
