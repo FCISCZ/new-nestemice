@@ -1,0 +1,14 @@
+Zdroj: https://www.e-usti.cz/zpravy/usti-nad-labem/143121-kdyz-vypadne-elektrina-nestaci-mit-generator-ustecky-kraj-chce-vlastni-zasoby-nafty
+Staženo: 2026-12-21
+---
+Poznámka: e-Ústí.cz zakazuje kopírování obsahu a blokuje přímé stažení (HTTP 403). Níže je věcný výtah faktů ze stránky, nikoli plný text.
+
+Když vypadne elektřina, nestačí mít generátor. Ústecký kraj chce vlastní zásoby nafty
+e-Ústí.cz, 21. 12. 2026, 6:48, Jakub Bouda
+
+- Ústecký kraj chystá vlastní zásoby nafty, aby při výpadku elektřiny (blackoutu) udržel v chodu nemocnice, záchrannou službu, domovy pro seniory a další krajské organizace minimálně tři dny.
+- Kraj prověřil 79 čerpacích stanic; vlastní záložní zdroj mělo jen 16 z nich. Některé stanice s generátorem přesto nemohly prodávat palivo, protože vypadly platební nebo evidenční systémy.
+- Nádrže se zásobami mají vzniknout v areálech (cestmistrovstvích) krajské Správy a údržby silnic. Kraj jedná o spolupráci se státní společností ČEPRO, další jednání jsou plánována na začátek roku 2027.
+- Kraj také pořídil satelitní připojení Starlink Mini a proškolil krizové pracovníky na komunikační síť PEGAS. Připravenost prověřilo listopadové cvičení Blackout 2026.
+- Kapacita plánovaných nádrží a harmonogram výstavby zatím nebyly upřesněny.
+- Hejtman Richard Brabec: „Naším cílem je vytvořit vlastní rezervy, které nám umožní zajistit provoz našich organizací minimálně po dobu tří dnů.“
