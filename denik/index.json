@@ -1,7 +1,51 @@
 {
-  "generated": "2026-12-21T07:12:56Z",
+  "generated": "2026-12-21T14:12:41Z",
   "description": "Seznam článků deníku. Aktualizuje AI (Claude Code nebo designér) při přidání článku. Každý článek je markdown v denik/clanky/YYYY-MM-DD-slug.md s frontmatterem. AI NESMÍ měnit nic mimo denik/.",
   "articles": [
+    {
+      "slug": "2026-12-21-zachranari-vanoce-155",
+      "date": "2026-12-21",
+      "title": "Záchranáři o Vánocích vyjíždějí častěji. Loni měli za svátky 842 případů",
+      "lede": "Krajská záchranka za tři Vánoce řešila 2387 událostí, nejčastěji úrazy a bolesti břicha. Při příznacích mrtvice volejte 155 i o svátcích.",
+      "tag": "komunita",
+      "sources": [
+        "e-usti.cz"
+      ],
+      "reading_time": "1 min"
+    },
+    {
+      "slug": "2026-12-21-hejcl-profesor-neurochirurgie",
+      "date": "2026-12-21",
+      "title": "Neurochirurg Masarykovy nemocnice Aleš Hejčl je profesorem. Dekret převzal od prezidenta",
+      "lede": "Ústecký neurochirurg Aleš Hejčl byl jmenován profesorem neurochirurgie. Specializuje se na mozkové aneurysmata a výzkum poranění míchy.",
+      "tag": "lidé",
+      "sources": [
+        "e-usti.cz"
+      ],
+      "reading_time": "1 min"
+    },
+    {
+      "slug": "2026-12-21-lakoma-barka-tisa",
+      "date": "2026-12-21",
+      "title": "Lakomá Barka v Tisé. Ochotníci zahrají Werichovu pohádku 27. prosince",
+      "lede": "Činohra Skaláček Tisá uvede v neděli 27. prosince od 15 hodin pohádkovou komedii Lakomá Barka podle Fimfára. Vstupné 100 korun.",
+      "tag": "kultura",
+      "sources": [
+        "e-usti.cz"
+      ],
+      "reading_time": "1 min"
+    },
+    {
+      "slug": "2026-12-21-seniangel-tlacitko-senioru",
+      "date": "2026-12-21",
+      "title": "Tísňové tlačítko na krku pomáhá ústeckým seniorům. Služba SeniAngel je zdarma",
+      "lede": "Asi 65 seniorů v Ústí nosí přívěsek napojený na strážníky. Při pádu spustí poplach sám. Zájemci se hlásí u pečovatelské služby.",
+      "tag": "komunita",
+      "sources": [
+        "e-usti.cz"
+      ],
+      "reading_time": "1 min"
+    },
     {
       "slug": "2026-12-21-skibus-telnice-linka10",
       "date": "2026-12-21",
