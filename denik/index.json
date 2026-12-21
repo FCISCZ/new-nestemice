@@ -1,7 +1,29 @@
 {
-  "generated": "2026-12-20T14:14:16Z",
+  "generated": "2026-12-21T07:12:56Z",
   "description": "Seznam článků deníku. Aktualizuje AI (Claude Code nebo designér) při přidání článku. Každý článek je markdown v denik/clanky/YYYY-MM-DD-slug.md s frontmatterem. AI NESMÍ měnit nic mimo denik/.",
   "articles": [
+    {
+      "slug": "2026-12-21-skibus-telnice-linka10",
+      "date": "2026-12-21",
+      "title": "Skibus do Telnice vyjíždí 23. prosince. Linka 10 pojede z Divadla o víkendech až do března",
+      "lede": "Turistická linka 10 jezdí z Divadla přes Lipovou do Zadní Telnice. Víkendy, svátky a prázdninové dny do 7. března, pět spojů denně.",
+      "tag": "doprava",
+      "sources": [
+        "dpmul.cz"
+      ],
+      "reading_time": "1 min"
+    },
+    {
+      "slug": "2026-12-21-kraj-zasoby-nafty",
+      "date": "2026-12-21",
+      "title": "Kraj chce vlastní zásoby nafty pro případ blackoutu. Nemocnice a domovy pro seniory má udržet tři dny",
+      "lede": "Z 79 prověřených čerpacích stanic mělo záložní zdroj jen 16. Kraj proto chystá vlastní nádrže s naftou v areálech údržby silnic.",
+      "tag": "úřad",
+      "sources": [
+        "e-usti.cz"
+      ],
+      "reading_time": "2 min"
+    },
     {
       "slug": "2026-12-20-mhd-vanocni-provoz",
       "date": "2026-12-20",

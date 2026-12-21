@@ -1,0 +1,33 @@
+Zdroj: https://www.dpmul.cz/aktualne-z-dopravy/turisticka-linka-10
+Staženo: 2026-12-21
+---
+Turistická linka 10
+10
+Sdílet
+Od 23. 12. 2026 do 7. 3. 2027
+bude v provozu linka 10 (SKIBUS) o víkendech a ve svátcích.
+Navíc bude v provozu ve dnech 23. 12., od 28. 12. do 31. 12. 2026, 29. 1. 2027 a od 8. 2. do 12. 2. 2027
+Sdílet
+
+=== Jízdní řád linky 10: https://www.dpmul.cz/uploads/elfinder/jizdni-rady/23-12-2026/sdruzene/010.pdf ===
+        10                                                   Divadlo - Lipová - Telnice, žel.st. - Zadní Telnice
+                     licence: 595010
+                                                                                                                                                                                                     Platnost od 23. prosince 2026 do 7. března 2027
+Přepravu zajišťuje: Dopravní podnik města Ústí nad Labem a.s., Revoluční 26, 401 11 Ústí nad Labem, tel. 800 100 613, www.dpmul.cz, info@dpmul.cz                                                  www.dpmul.cz        www.usti-nad-labem.cz           www.dopravauk.cz
+                                                                                                1            3             5             7            9      301     303     305     307     309
+        km                                       Stanice
+         0                   1         Divadlo                                              8.30         9.45         11.00         14.05           15.20   8.30   9.45    11.00   14.05   15.20
+         5                   2         Lipová                                               8.40         9.55         11.10         14.15           15.30   8.40   9.55    11.10   14.15   15.30
+         14                  3         Telnice, žel.st.                                     8.52         10.07        11.22         14.27           15.42   8.52   10.07   11.22   14.27   15.42
+         17                  4         Zadní Telnice                                        9.00         10.15        11.30         14.35           15.50   9.00   10.15   11.30   14.35   15.50
+                                                                                                2            4             6             8            10     302     304     306     308     310
+        km                                       Stanice
+         0                   1         Zadní Telnice                                        9.05         10.20        13.30         14.45           16.00   9.05   10.20   13.30   14.45   16.00
+         4                   2         Telnice, žel.st.                                     9.13         10.28        13.38         14.53           16.08   9.13   10.28   13.38   14.53   16.08
+         13                  3         Lipová                                               9.25         10.40        13.50         15.05           16.20   9.25   10.40   13.50   15.05   16.20
+         17                  4         Divadlo                                              9.35         10.50        14.00         15.15           16.30   9.35   10.50   14.00   15.15   16.30
+      - jede v sobotu
+     - jede v neděli a ve státem uznané svátky
+      - jede v pracovních dnech
+      - Jede 23.12.2026, od 28.12.2026 do 31.12.2026, 29.1.2027, od 8.2.2027 do 12.2.2027
+Přepravní řád a informace o tarifu jsou zveřejněny na informačním místu dopravce - www.dpmul.cz/cestovani-mhd/podminky-prepravy.                                                                     Zpracováno systémemSKELETON® FS software s.r.o.
