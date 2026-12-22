@@ -1,7 +1,40 @@
 {
-  "generated": "2026-12-21T14:12:41Z",
+  "generated": "2026-12-22T07:12:32Z",
   "description": "Seznam článků deníku. Aktualizuje AI (Claude Code nebo designér) při přidání článku. Každý článek je markdown v denik/clanky/YYYY-MM-DD-slug.md s frontmatterem. AI NESMÍ měnit nic mimo denik/.",
   "articles": [
+    {
+      "slug": "2026-12-22-prvni-trolejbus-33tr",
+      "date": "2026-12-22",
+      "title": "První nový trolejbus Škoda 33Tr je v Ústí. Dvanáct kilometrů ujede i bez trolejí",
+      "lede": "Dopravní podnik v pondělí převzal první z dvaceti objednaných kloubových trolejbusů. Baterie mu dovolí jezdit i mimo trolejové vedení.",
+      "tag": "doprava",
+      "sources": [
+        "dpmul.cz"
+      ],
+      "reading_time": "1 min"
+    },
+    {
+      "slug": "2026-12-22-lekarny-svatky-pohotovost",
+      "date": "2026-12-22",
+      "title": "Kam pro léky o svátcích. Lékárna v Masarykově nemocnici otevře i na Štědrý den odpoledne",
+      "lede": "Pohotovostní lékárna v ústecké nemocnici bude otevřená 24. prosince od 14 do 18 hodin, o svátcích a na Nový rok od 9 do 18.",
+      "tag": "komunita",
+      "sources": [
+        "kzcr.eu"
+      ],
+      "reading_time": "1 min"
+    },
+    {
+      "slug": "2026-12-22-zoo-stedry-den-nadilka",
+      "date": "2026-12-22",
+      "title": "Štědrá zoo. Zvířata dostanou 24. prosince nadílku, děti mají vstup za korunu",
+      "lede": "Ústecká zoo zve na Štědrý den na vánoční nadílku pro zvířata. Program začíná v 10 hodin u tuleňů, děti a psi platí korunu.",
+      "tag": "kultura",
+      "sources": [
+        "zoousti.cz"
+      ],
+      "reading_time": "1 min"
+    },
     {
       "slug": "2026-12-21-zachranari-vanoce-155",
       "date": "2026-12-21",
