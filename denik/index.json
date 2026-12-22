@@ -1,7 +1,53 @@
 {
-  "generated": "2026-12-22T07:12:32Z",
+  "generated": "2026-12-22T14:12:16Z",
   "description": "Seznam článků deníku. Aktualizuje AI (Claude Code nebo designér) při přidání článku. Každý článek je markdown v denik/clanky/YYYY-MM-DD-slug.md s frontmatterem. AI NESMÍ měnit nic mimo denik/.",
   "articles": [
+    {
+      "slug": "2026-12-22-sberne-dvory-knihovny-svatky",
+      "date": "2026-12-22",
+      "title": "Sběrný dvůr v Krásném Březně bude o svátcích zavřený. Knihovna otevře až v lednu",
+      "lede": "Přes svátky zavřou sběrné dvory v Krásném Březně a Všebořicích. Knihovna Ústeckého kraje je zavřená do 3. ledna, knihobox funguje dál.",
+      "tag": "komunita",
+      "sources": [
+        "knihovnauk.cz",
+        "e-usti.cz"
+      ],
+      "reading_time": "1 min"
+    },
+    {
+      "slug": "2026-12-22-pyrotechnika-pokuta-straznici",
+      "date": "2026-12-22",
+      "title": "Muž odmítl pokutu za pyrotechniku na ulici. Teď mu hrozí až sto tisíc korun",
+      "lede": "Strážníci v neděli přistihli muže při odpalování pyrotechniky. Dva tisíce na místě odmítl, případ míří k přestupkové komisi.",
+      "tag": "komunita",
+      "sources": [
+        "ustecky.denik.cz",
+        "e-usti.cz"
+      ],
+      "reading_time": "1 min"
+    },
+    {
+      "slug": "2026-12-22-svoz-odpadu-svatky-parkovani",
+      "date": "2026-12-22",
+      "title": "Popeláři jezdí i o svátcích. Město prosí řidiče, aby jim nechali volný průjezd",
+      "lede": "Svoz odpadu běží přes Vánoce standardně. Špatně zaparkované auto může zablokovat vývoz v celé ulici, upozorňuje magistrát.",
+      "tag": "doprava",
+      "sources": [
+        "usti.cz"
+      ],
+      "reading_time": "1 min"
+    },
+    {
+      "slug": "2026-12-22-volejbal-benatky-vyhra",
+      "date": "2026-12-22",
+      "title": "Ústečtí volejbalisté vyhráli v Benátkách nad Jizerou 3:0",
+      "lede": "SKV Ústí zvládlo poslední letošní zápas venku bez ztráty setu. O výhře ve 12. kole extraligy rozhodly těsné koncovky.",
+      "tag": "sport",
+      "sources": [
+        "ustecky.denik.cz"
+      ],
+      "reading_time": "1 min"
+    },
     {
       "slug": "2026-12-22-prvni-trolejbus-33tr",
       "date": "2026-12-22",
