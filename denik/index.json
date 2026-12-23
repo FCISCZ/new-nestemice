@@ -1,7 +1,54 @@
 {
-  "generated": "2026-12-23T07:12:09Z",
+  "generated": "2026-12-23T14:13:21Z",
   "description": "Seznam článků deníku. Aktualizuje AI (Claude Code nebo designér) při přidání článku. Každý článek je markdown v denik/clanky/YYYY-MM-DD-slug.md s frontmatterem. AI NESMÍ měnit nic mimo denik/.",
   "articles": [
+    {
+      "slug": "2026-12-23-implantat-ocnice-ridic",
+      "date": "2026-12-23",
+      "title": "Řidiči po napadení nahradili kost pod okem titanem z 3D tiskárny. Operovali v Masarykově nemocnici",
+      "lede": "Lékaři Masarykovy nemocnice opravili 52letému řidiči špatně srostlou očnici titanovým implantátem na míru. Muž doufá v návrat za volant.",
+      "tag": "lidé",
+      "sources": [
+        "kzcr.eu",
+        "e-usti.cz",
+        "ustecky.denik.cz"
+      ],
+      "reading_time": "1 min"
+    },
+    {
+      "slug": "2026-12-23-fotbalovy-stadion-studie",
+      "date": "2026-12-23",
+      "title": "Město uvažuje o fotbalovém stadionu bez atletické dráhy. Nejdřív chce studii a ovál ve Všebořicích",
+      "lede": "Náměstek primátora Petr Křivan popsal plány na přestavbu Městského stadionu. Cena ani kapacita známé nejsou, atleti mají dostat zázemí ve Všebořicích.",
+      "tag": "sport",
+      "sources": [
+        "ustecky.denik.cz"
+      ],
+      "reading_time": "1 min"
+    },
+    {
+      "slug": "2026-12-23-divocak-odchytova-klec",
+      "date": "2026-12-23",
+      "title": "V odchytové kleci městské policie skončil mladý divočák. Strážníci ho našli při ranní kontrole",
+      "lede": "Strážníci v úterý ráno našli v odchytové kleci mladé divoké prase. Klece spravují s myslivci, vedle odstřelů mají krotit počty divočáků ve městě.",
+      "tag": "příroda",
+      "sources": [
+        "ustecky.denik.cz",
+        "e-usti.cz"
+      ],
+      "reading_time": "1 min"
+    },
+    {
+      "slug": "2026-12-23-policista-hlincik-duchod",
+      "date": "2026-12-23",
+      "title": "Po 46 letech u policie odchází do důchodu. Josef Hlinčík sloužil na dálničním oddělení v Řehlovicích",
+      "lede": "Praporčík Josef Hlinčík nastoupil k policii v září 1980 a většinu služby strávil u dopravky. Kolegové z Řehlovic se s ním rozloučili potleskem.",
+      "tag": "lidé",
+      "sources": [
+        "ustecky.denik.cz"
+      ],
+      "reading_time": "1 min"
+    },
     {
       "slug": "2026-12-23-poplatek-odpad-konec-roku",
       "date": "2026-12-23",
