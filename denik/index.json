@@ -1,7 +1,42 @@
 {
-  "generated": "2026-12-22T14:12:16Z",
+  "generated": "2026-12-23T07:12:09Z",
   "description": "Seznam článků deníku. Aktualizuje AI (Claude Code nebo designér) při přidání článku. Každý článek je markdown v denik/clanky/YYYY-MM-DD-slug.md s frontmatterem. AI NESMÍ měnit nic mimo denik/.",
   "articles": [
+    {
+      "slug": "2026-12-23-poplatek-odpad-konec-roku",
+      "date": "2026-12-23",
+      "title": "Poplatek za odpad jde bez navýšení zaplatit do konce roku. Pokladna bere peníze naposledy 30. prosince",
+      "lede": "Kdo ještě nezaplatil 720 korun za odpad za rok 2026, má čas do 31. prosince. Rozhoduje den, kdy peníze dorazí na účet města.",
+      "tag": "úřad",
+      "sources": [
+        "odpady.usti.cz",
+        "e-usti.cz"
+      ],
+      "reading_time": "1 min"
+    },
+    {
+      "slug": "2026-12-23-energetici-svatky-trmice-strekov",
+      "date": "2026-12-23",
+      "title": "Teplo z Trmic i proud ze Střekova. Směny poběží i na Štědrý den",
+      "lede": "V Teplárně Trmice bude o Vánocích na každé směně 18 lidí, ve vodní elektrárně Střekov dva. Plánované odstávky elektřiny o svátcích nebudou.",
+      "tag": "lidé",
+      "sources": [
+        "ustecky.denik.cz",
+        "e-usti.cz"
+      ],
+      "reading_time": "1 min"
+    },
+    {
+      "slug": "2026-12-23-vystava-atlas-rostlin-ujep",
+      "date": "2026-12-23",
+      "title": "Výstava v kampusu UJEP ukazuje českou květenu. Po svátcích otevře 4. ledna",
+      "lede": "Fotografie z připravovaného atlasu rostlin jsou k vidění v budově CPTO v Pasteurově ulici do 2. února. Přes svátky je budova zavřená.",
+      "tag": "příroda",
+      "sources": [
+        "ujep.cz"
+      ],
+      "reading_time": "1 min"
+    },
     {
       "slug": "2026-12-22-sberne-dvory-knihovny-svatky",
       "date": "2026-12-22",
