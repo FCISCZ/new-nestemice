@@ -1,7 +1,51 @@
 {
-  "generated": "2026-12-24T07:13:46Z",
+  "generated": "2026-12-24T14:12:53Z",
   "description": "Seznam článků deníku. Aktualizuje AI (Claude Code nebo designér) při přidání článku. Každý článek je markdown v denik/clanky/YYYY-MM-DD-slug.md s frontmatterem. AI NESMÍ měnit nic mimo denik/.",
   "articles": [
+    {
+      "slug": "2026-12-24-straznici-vanocni-trhy-centrum",
+      "date": "2026-12-24",
+      "title": "Strážníci o svátcích hlídají centrum a vánoční trhy. Pomáhají i lidem doma",
+      "lede": "Městská policie dohlíží na trhy, výzdobu a stánky v centru Ústí. Nedávno strážníci pomohli i seniorce, která se nedostala z vany.",
+      "tag": "komunita",
+      "sources": [
+        "ustecky.denik.cz"
+      ],
+      "reading_time": "1 min"
+    },
+    {
+      "slug": "2026-12-24-the-boom-vanocni-koncert",
+      "date": "2026-12-24",
+      "title": "The Boom hráli Beatles do půlnoci. Vánoční koncert v Domě kultury byl už šestatřicátý",
+      "lede": "Kapela The Boom s orchestrem zahrála 19. prosince v ústeckém Domě kultury. Součástí večera bylo předání šeku pro ústeckou onkologii.",
+      "tag": "kultura",
+      "sources": [
+        "ustecky.denik.cz"
+      ],
+      "reading_time": "1 min"
+    },
+    {
+      "slug": "2026-12-24-fantis-vedouci-tymu-maly-fotbal",
+      "date": "2026-12-24",
+      "title": "Antonín Fantiš skončil s velkým fotbalem. V Ústí zůstává jako vedoucí týmu",
+      "lede": "Čtyřiatřicetiletý útočník se v listopadu rozloučil s kariérou v druholigovém Ústí. V klubu pokračuje jako vedoucí týmu a hraje malý fotbal.",
+      "tag": "sport",
+      "sources": [
+        "ustecky.denik.cz"
+      ],
+      "reading_time": "1 min"
+    },
+    {
+      "slug": "2026-12-24-skrivanek-panorama-restaurace",
+      "date": "2026-12-24",
+      "title": "Horní patro Panoramy na Skřivánku je dál prázdné. Nové bistro otevřelo v Ondříčkově ulici",
+      "lede": "Prostor po bývalé Panče na sídlišti Skřivánek zůstává bez nájemce. V Ondříčkově ulici ale místo restaurace Motýlek funguje nové bistro.",
+      "tag": "komunita",
+      "sources": [
+        "ustecky.denik.cz"
+      ],
+      "reading_time": "1 min"
+    },
     {
       "slug": "2026-12-24-zimy-snih-usti-historie",
       "date": "2026-12-24",
