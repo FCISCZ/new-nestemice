@@ -1,7 +1,52 @@
 {
-  "generated": "2026-12-25T07:14:43Z",
+  "generated": "2026-12-25T14:13:51Z",
   "description": "Seznam článků deníku. Aktualizuje AI (Claude Code nebo designér) při přidání článku. Každý článek je markdown v denik/clanky/YYYY-MM-DD-slug.md s frontmatterem. AI NESMÍ měnit nic mimo denik/.",
   "articles": [
+    {
+      "slug": "2026-12-25-hasici-stedry-den-kraj",
+      "date": "2026-12-25",
+      "title": "Hasiči měli na Štědrý den klidnější službu. V kraji nejčastěji odklízeli spadlé stromy",
+      "lede": "Dvanáct spadlých stromů, tři dopravní nehody a hořící věnec v mosteckém bytě. Štědrý den byl pro hasiče v Ústeckém kraji poměrně klidný.",
+      "tag": "komunita",
+      "sources": [
+        "mostecky.denik.cz",
+        "e-usti.cz"
+      ],
+      "reading_time": "1 min"
+    },
+    {
+      "slug": "2026-12-25-filmy-z-kraje-televize",
+      "date": "2026-12-25",
+      "title": "Tiské stěny, Dolský mlýn i Fláje. Televize o víkendu ukáže filmy natočené v našem kraji",
+      "lede": "Pyšná princezna, Tři bratři nebo Princezna stokrát jinak. Přehled filmů z Ústeckého kraje, které dávají televize od pátku do neděle.",
+      "tag": "kultura",
+      "sources": [
+        "e-usti.cz"
+      ],
+      "reading_time": "1 min"
+    },
+    {
+      "slug": "2026-12-25-slovan-pisek-posledni-misto",
+      "date": "2026-12-25",
+      "title": "Slovan vedl v Písku 3:1, ale prohrál 3:4. Rok končí na posledním místě tabulky",
+      "lede": "Ústečtí hokejisté ztratili v posledním zápase roku dvoubrankový náskok. Po prohře v Písku klesli na dno druholigové tabulky.",
+      "tag": "sport",
+      "sources": [
+        "ustecky.denik.cz"
+      ],
+      "reading_time": "1 min"
+    },
+    {
+      "slug": "2026-12-25-sluneta-hradec-porazka",
+      "date": "2026-12-25",
+      "title": "Sluneta doma podlehla Hradci Králové 93:96. Kritiku sklidila hlavně obrana",
+      "lede": "Ústečtí basketbalisté nezvládli domácí zápas s Hradcem Králové. Bodově je dotáhl USK a mluví se o budoucnosti trenéra Tomáše Reimera.",
+      "tag": "sport",
+      "sources": [
+        "ustecky.denik.cz"
+      ],
+      "reading_time": "1 min"
+    },
     {
       "slug": "2026-12-25-malva-schalek-dar-muzeu",
       "date": "2026-12-25",
