@@ -1,7 +1,40 @@
 {
-  "generated": "2026-12-24T14:12:53Z",
+  "generated": "2026-12-25T07:14:43Z",
   "description": "Seznam článků deníku. Aktualizuje AI (Claude Code nebo designér) při přidání článku. Každý článek je markdown v denik/clanky/YYYY-MM-DD-slug.md s frontmatterem. AI NESMÍ měnit nic mimo denik/.",
   "articles": [
+    {
+      "slug": "2026-12-25-malva-schalek-dar-muzeu",
+      "date": "2026-12-25",
+      "title": "Ústecké muzeum dostalo devět obrazů Malvy Schalek. Malířka jezdila za příbuznými do Trmic",
+      "lede": "Sběratelka z Heidelbergu darovala muzeu devět obrazů židovské malířky Malvy Schalek. Ta měla příbuzné v Trmicích a zachytila život v terezínském ghettu.",
+      "tag": "kultura",
+      "sources": [
+        "muzeumusti.cz"
+      ],
+      "reading_time": "1 min"
+    },
+    {
+      "slug": "2026-12-25-franek-svadov-strelec-roku",
+      "date": "2026-12-25",
+      "title": "Nejlepším střelcem Ústecka je Martin Franěk ze Svádova. V pětačtyřiceti dal 38 gólů",
+      "lede": "Pětačtyřicetiletý Martin Franěk ze Svádova-Olšinek nastřílel v roce 2026 nejvíc gólů v okrese. O prvním místě rozhodl jediný zásah.",
+      "tag": "sport",
+      "sources": [
+        "ustecky.denik.cz"
+      ],
+      "reading_time": "1 min"
+    },
+    {
+      "slug": "2026-12-25-rekordy-usti-brambury-babicka",
+      "date": "2026-12-25",
+      "title": "Had z deseti tisíc tub brambůrek i 505 vydání Babičky. Ústí má v knihách rekordů několik zápisů",
+      "lede": "Web e-Ústí.cz připomněl rekordy ze severu Čech. Z Ústí je mezi nimi had z tub brambůrek, sbírka Babiček i kadeřnice s 59 lety praxe.",
+      "tag": "lidé",
+      "sources": [
+        "e-usti.cz"
+      ],
+      "reading_time": "1 min"
+    },
     {
       "slug": "2026-12-24-straznici-vanocni-trhy-centrum",
       "date": "2026-12-24",
