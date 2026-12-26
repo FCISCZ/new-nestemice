@@ -1,7 +1,41 @@
 {
-  "generated": "2026-12-25T14:13:51Z",
+  "generated": "2026-12-26T07:13:59Z",
   "description": "Seznam článků deníku. Aktualizuje AI (Claude Code nebo designér) při přidání článku. Každý článek je markdown v denik/clanky/YYYY-MM-DD-slug.md s frontmatterem. AI NESMÍ měnit nic mimo denik/.",
   "articles": [
+    {
+      "slug": "2026-12-26-tipy-svatky-vetruse-oparensky-expres",
+      "date": "2026-12-26",
+      "title": "Brusle na Větruši, vlak Oparenským údolím nebo muzeum. Kam vyrazit o svátečním víkendu",
+      "lede": "Kluziště na Větruši má o víkendu otevřeno od 13 do 18 hodin. Z Litoměřic jezdí Oparenský expres a otevřené je i ústecké muzeum.",
+      "tag": "kultura",
+      "sources": [
+        "kudyznudy.cz",
+        "muzeumusti.cz"
+      ],
+      "reading_time": "2 min"
+    },
+    {
+      "slug": "2026-12-26-pohlednice-babka-dar-muzeu",
+      "date": "2026-12-26",
+      "title": "Muzeum dostane 230 předválečných pohlednic. Je na nich Tisá, Petrovice i Telnice",
+      "lede": "Renate von Babka, jejíž rodina musela po válce odejít z Petrovic, věnuje ústeckému muzeu sbírku 230 předválečných pohlednic.",
+      "tag": "kultura",
+      "sources": [
+        "muzeumusti.cz"
+      ],
+      "reading_time": "1 min"
+    },
+    {
+      "slug": "2026-12-26-anketa-rozhodci-ustecko",
+      "date": "2026-12-26",
+      "title": "Fanoušci vybírají nejoblíbenějšího rozhodčího Ústecka. Hlasovat jde do poloviny ledna",
+      "lede": "Ústecký deník hledá nejoblíbenějšího fotbalového rozhodčího okresu. Nominovaných je 27 a hlasování končí 15. ledna.",
+      "tag": "sport",
+      "sources": [
+        "ustecky.denik.cz"
+      ],
+      "reading_time": "1 min"
+    },
     {
       "slug": "2026-12-25-hasici-stedry-den-kraj",
       "date": "2026-12-25",
