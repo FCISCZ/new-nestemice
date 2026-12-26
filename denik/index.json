@@ -1,7 +1,40 @@
 {
-  "generated": "2026-12-26T07:13:59Z",
+  "generated": "2026-12-26T14:14:15Z",
   "description": "Seznam článků deníku. Aktualizuje AI (Claude Code nebo designér) při přidání článku. Každý článek je markdown v denik/clanky/YYYY-MM-DD-slug.md s frontmatterem. AI NESMÍ měnit nic mimo denik/.",
   "articles": [
+    {
+      "slug": "2026-12-26-kuban-viagem-budoucnost-klubu",
+      "date": "2026-12-26",
+      "title": "Majitel Viagemu odmítá, že by klub prodával. S městem připravuje memorandum o spolupráci",
+      "lede": "Přemysl Kubáň v Ústeckém deníku popřel, že by nabízel fotbalový klub k prodeji. S městem chystá memorandum, bez jeho podpory by klub přestěhoval.",
+      "tag": "sport",
+      "sources": [
+        "ustecky.denik.cz"
+      ],
+      "reading_time": "1 min"
+    },
+    {
+      "slug": "2026-12-26-lokomotif-cup-68-tisic",
+      "date": "2026-12-26",
+      "title": "Futsalový Lokomotif Cup vynesl 68 tisíc korun pro děti s handicapem ze Severní Terasy",
+      "lede": "Charitativní futsalový turnaj vybral 68 tisíc korun pro děti s handicapem ze Severní Terasy. Poprvé ho vyhrál tým Šluknova.",
+      "tag": "komunita",
+      "sources": [
+        "ustecky.denik.cz"
+      ],
+      "reading_time": "1 min"
+    },
+    {
+      "slug": "2026-12-26-zapas-primatora-stara-garda",
+      "date": "2026-12-26",
+      "title": "Ústecká stará garda porazila Teplice 8:3. Vánoční zápas primátora se hrál počtvrté",
+      "lede": "Bývalí fotbalisté Ústí vyhráli čtvrtý ročník vánočního zápasu primátora. Teplice porazili 8:3, tři góly dal Pavel Veleba.",
+      "tag": "sport",
+      "sources": [
+        "ustecky.denik.cz"
+      ],
+      "reading_time": "1 min"
+    },
     {
       "slug": "2026-12-26-tipy-svatky-vetruse-oparensky-expres",
       "date": "2026-12-26",
