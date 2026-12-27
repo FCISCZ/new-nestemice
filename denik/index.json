@@ -1,7 +1,51 @@
 {
-  "generated": "2026-12-27T07:14:07Z",
+  "generated": "2026-12-27T14:14:02Z",
   "description": "Seznam článků deníku. Aktualizuje AI (Claude Code nebo designér) při přidání článku. Každý článek je markdown v denik/clanky/YYYY-MM-DD-slug.md s frontmatterem. AI NESMÍ měnit nic mimo denik/.",
   "articles": [
+    {
+      "slug": "2026-12-27-mojzir-nejvyssi-navstevnost",
+      "date": "2026-12-27",
+      "title": "Na amatérský fotbal se na Ústecku chodí nejvíc do Mojžíře. Táhlo hlavně derby s Neštěmicemi",
+      "lede": "Mojžíř má z amatérských klubů okresu nejvyšší průměrnou návštěvu. Na jarní derby s béčkem Neštěmic přišlo nejvíc lidí mimo druhou ligu.",
+      "tag": "sport",
+      "sources": [
+        "ustecky.denik.cz"
+      ],
+      "reading_time": "1 min"
+    },
+    {
+      "slug": "2026-12-27-sluneta-pardubice-reimer-zustava",
+      "date": "2026-12-27",
+      "title": "Sluneta hraje dnes v Pardubicích u lídra ligy. Trenér Reimer zůstává",
+      "lede": "Ústečtí basketbalisté nastupují v neděli od 15:30 v Pardubicích. Klub potvrdil, že trenér Tomáš Reimer po prohře s Hradcem pokračuje.",
+      "tag": "sport",
+      "sources": [
+        "ustecky.denik.cz"
+      ],
+      "reading_time": "1 min"
+    },
+    {
+      "slug": "2026-12-27-hoax-radary-navod",
+      "date": "2026-12-27",
+      "title": "Návod, jak vyzrát na radar, řidičům nepomůže. Starý řetězový e-mail nejspíš vznikl v Ústí",
+      "lede": "Chtít po hlídce kalibrační protokol pokutu nezruší. Ústecký deník popsal původ řetězového e-mailu, který koluje mezi řidiči od roku 2009.",
+      "tag": "doprava",
+      "sources": [
+        "ustecky.denik.cz"
+      ],
+      "reading_time": "1 min"
+    },
+    {
+      "slug": "2026-12-27-zvon-svaty-vaclav-probostov",
+      "date": "2026-12-27",
+      "title": "V dílně v Proboštově ležel zvon z roku 1811 se svatým Václavem. Oprava vyjde na 150 tisíc",
+      "lede": "Malečovský spolek dostal darem zapomenutý zvon z pražské dílny Kühner. Rád by ho opravil a vrátil na některou z kapliček v kraji.",
+      "tag": "kultura",
+      "sources": [
+        "muzeumusti.cz"
+      ],
+      "reading_time": "1 min"
+    },
     {
       "slug": "2026-12-27-zubri-krajina-po-tezbe",
       "date": "2026-12-27",
