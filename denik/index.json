@@ -1,7 +1,51 @@
 {
-  "generated": "2026-12-28T07:12:24Z",
+  "generated": "2026-12-28T14:12:00Z",
   "description": "Seznam článků deníku. Aktualizuje AI (Claude Code nebo designér) při přidání článku. Každý článek je markdown v denik/clanky/YYYY-MM-DD-slug.md s frontmatterem. AI NESMÍ měnit nic mimo denik/.",
   "articles": [
+    {
+      "slug": "2026-12-28-krematorium-treti-linka",
+      "date": "2026-12-28",
+      "title": "Nové krematorium na Střekově dostane třetí kremační linku za 11,6 milionu korun",
+      "lede": "Rada města schválila zakázku na třetí kremační linku. Přihlásil se jediný zájemce, hotovo má být do půl roku od účinnosti smlouvy.",
+      "tag": "úřad",
+      "sources": [
+        "ustecky.denik.cz"
+      ],
+      "reading_time": "1 min"
+    },
+    {
+      "slug": "2026-12-28-chripka-epidemie-prelom-roku",
+      "date": "2026-12-28",
+      "title": "Chřipková epidemie potrvá i přes Nový rok. Ústecko je dál nad epidemickým prahem",
+      "lede": "Nemocných v kraji za týden přibylo o deset procent, samotné chřipky o třetinu. Nad epidemickým prahem jsou čtyři okresy včetně Ústecka.",
+      "tag": "komunita",
+      "sources": [
+        "e-usti.cz"
+      ],
+      "reading_time": "1 min"
+    },
+    {
+      "slug": "2026-12-28-sluneta-pardubice-vyhra",
+      "date": "2026-12-28",
+      "title": "Sluneta vyhrála u lídra v Pardubicích 80:78. Otočila třináctibodovou ztrátu",
+      "lede": "Čtyři minuty před koncem Ústí prohrávalo o 13 bodů. Rozhodl Marcus Shaver, Pardubicím skončila série deseti výher.",
+      "tag": "sport",
+      "sources": [
+        "ustecky.denik.cz"
+      ],
+      "reading_time": "1 min"
+    },
+    {
+      "slug": "2026-12-28-straznici-hrbitovy-svatky",
+      "date": "2026-12-28",
+      "title": "Strážníci o svátcích a kolem Silvestra víc hlídají ústecké hřbitovy",
+      "lede": "Městská policie věnuje hřbitovům o svátcích větší pozornost. Hlídá pořádek, poškozené vybavení i dopravu a parkování v okolí.",
+      "tag": "komunita",
+      "sources": [
+        "ustecky.denik.cz"
+      ],
+      "reading_time": "1 min"
+    },
     {
       "slug": "2026-12-28-novorocni-ohnostroj-vetruse",
       "date": "2026-12-28",
