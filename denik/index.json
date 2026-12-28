@@ -1,7 +1,41 @@
 {
-  "generated": "2026-12-27T14:14:02Z",
+  "generated": "2026-12-28T07:12:24Z",
   "description": "Seznam článků deníku. Aktualizuje AI (Claude Code nebo designér) při přidání článku. Každý článek je markdown v denik/clanky/YYYY-MM-DD-slug.md s frontmatterem. AI NESMÍ měnit nic mimo denik/.",
   "articles": [
+    {
+      "slug": "2026-12-28-novorocni-ohnostroj-vetruse",
+      "date": "2026-12-28",
+      "title": "Novoroční ohňostroj na Větruši začne v 18 hodin. Lanovka bude přes dvě hodiny stát",
+      "lede": "Ohňostroj odpálí město 1. ledna v 18 hodin z Větruše. Lanovka nepojede od 16:45 do 19:00, na cestu nahoru i dolů je třeba myslet předem.",
+      "tag": "doprava",
+      "sources": [
+        "dpmul.cz",
+        "seznamzpravy.cz"
+      ],
+      "reading_time": "1 min"
+    },
+    {
+      "slug": "2026-12-28-divadlo-analyza-budoucnost",
+      "date": "2026-12-28",
+      "title": "Město si nechá za 393 tisíc korun posoudit budoucnost městského divadla",
+      "lede": "Rada města uvolnila 393 tisíc korun na odbornou analýzu Divadla města Ústí nad Labem. Má posoudit jeho stav a navrhnout, kam dál.",
+      "tag": "kultura",
+      "sources": [
+        "ustecky.denik.cz"
+      ],
+      "reading_time": "1 min"
+    },
+    {
+      "slug": "2026-12-28-zoo-silvestr-hluk",
+      "date": "2026-12-28",
+      "title": "Ústecká zoo před Silvestrem: většina zvířat bude přes noc uvnitř, pomohlo by vynechat pyrotechniku",
+      "lede": "Zvířata v ústecké zoo přečkají silvestrovskou noc hlavně ve vnitřních ubikacích. V minulosti tu po oslavách uhynulo několik volně žijících ptáků.",
+      "tag": "příroda",
+      "sources": [
+        "ustecky.denik.cz"
+      ],
+      "reading_time": "1 min"
+    },
     {
       "slug": "2026-12-27-mojzir-nejvyssi-navstevnost",
       "date": "2026-12-27",
