@@ -1,7 +1,52 @@
 {
-  "generated": "2026-12-29T07:12:00Z",
+  "generated": "2026-12-29T14:12:35Z",
   "description": "Seznam článků deníku. Aktualizuje AI (Claude Code nebo designér) při přidání článku. Každý článek je markdown v denik/clanky/YYYY-MM-DD-slug.md s frontmatterem. AI NESMÍ měnit nic mimo denik/.",
   "articles": [
+    {
+      "slug": "2026-12-29-implantat-hrudnik-operace",
+      "date": "2026-12-29",
+      "title": "Ústečtí chirurgové nahradili muži část hrudní kosti titanem z 3D tiskárny",
+      "lede": "Lékaři Masarykovy nemocnice odstranili šestatřicetiletému muži nezhoubný nádor a vložili mu devítidílnou náhradu. V Česku je to druhý takový zákrok.",
+      "tag": "lidé",
+      "sources": [
+        "kzcr.eu",
+        "ustecky.denik.cz"
+      ],
+      "reading_time": "1 min"
+    },
+    {
+      "slug": "2026-12-29-protipovodnove-zabrany-zakazka",
+      "date": "2026-12-29",
+      "title": "Ústí koupí nové mobilní protipovodňové zábrany. Zakázka vyjde na 4,5 milionu korun",
+      "lede": "Radní přidělili zakázku na mobilní protipovodňové stěny firmě JaP – Jacina. Dodat je má do 90 dnů od podpisu smlouvy.",
+      "tag": "úřad",
+      "sources": [
+        "ustecky.denik.cz"
+      ],
+      "reading_time": "1 min"
+    },
+    {
+      "slug": "2026-12-29-zachranka-rok-2026-sanitky",
+      "date": "2026-12-29",
+      "title": "Krajská záchranka letos pořídila 27 sanitek za téměř 130 milionů korun",
+      "lede": "Zdravotnická záchranná služba Ústeckého kraje shrnula rok 2026. Přibylo 27 vozů, akreditace pro výuku záchranářů a 255 preventivních akcí.",
+      "tag": "komunita",
+      "sources": [
+        "ustecky.denik.cz"
+      ],
+      "reading_time": "1 min"
+    },
+    {
+      "slug": "2026-12-29-straznici-seniorka-tlacitko",
+      "date": "2026-12-29",
+      "title": "Seniorka po pádu doma zmáčkla tísňové tlačítko. Strážníci ji ošetřili a předali záchranářům",
+      "lede": "Žena doma upadla a nemohla vstát. Pomoc si přivolala tísňovým tlačítkem, strážníci jí ošetřili hlavu a záchranka ji odvezla do nemocnice.",
+      "tag": "komunita",
+      "sources": [
+        "e-usti.cz"
+      ],
+      "reading_time": "1 min"
+    },
     {
       "slug": "2026-12-29-silvestrovsky-beh-velke-brezno",
       "date": "2026-12-29",
