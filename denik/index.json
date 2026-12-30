@@ -1,7 +1,53 @@
 {
-  "generated": "2026-12-29T14:12:35Z",
+  "generated": "2026-12-30T07:12:20Z",
   "description": "Seznam článků deníku. Aktualizuje AI (Claude Code nebo designér) při přidání článku. Každý článek je markdown v denik/clanky/YYYY-MM-DD-slug.md s frontmatterem. AI NESMÍ měnit nic mimo denik/.",
   "articles": [
+    {
+      "slug": "2026-12-30-albert-nestemice-najem",
+      "date": "2026-12-30",
+      "title": "Albert v Neštěmicích má zůstat do roku 2042. Obvod chystá novou nájemní smlouvu",
+      "lede": "Neštěmická radnice zveřejnila záměr uzavřít se supermarketem nájem na dalších 15 let. Ročně má platit nejméně 1,32 milionu korun bez DPH.",
+      "tag": "úřad",
+      "sources": [
+        "nestemice.eu"
+      ],
+      "reading_time": "1 min"
+    },
+    {
+      "slug": "2026-12-30-semafory-zizkova-drazni",
+      "date": "2026-12-30",
+      "title": "Na Žižkově ulici přibudou semafory a kamery. Stavba má stát 11,5 milionu korun",
+      "lede": "Radní schválili smlouvy ke křižovatce Žižkovy a Drážní ulice. Semafory mají hlídat rychlost i jízdu na červenou, žádá si je policie.",
+      "tag": "doprava",
+      "sources": [
+        "e-usti.cz",
+        "ustecky.denik.cz"
+      ],
+      "reading_time": "1 min"
+    },
+    {
+      "slug": "2026-12-30-ohnostroj-vetruse-zakaz-vstupu",
+      "date": "2026-12-30",
+      "title": "Na Větruši se za novoročním ohňostrojem nechoďte, areál bude zavřený. Město radí jiná místa",
+      "lede": "Do areálu Větruše 1. ledna kvůli ohňostroji veřejnost nesmí. Dobrý výhled má být z Mariánské skály, Erbenovy vyhlídky nebo od Labe.",
+      "tag": "komunita",
+      "sources": [
+        "usti.cz",
+        "ustecky.denik.cz"
+      ],
+      "reading_time": "1 min"
+    },
+    {
+      "slug": "2026-12-30-letni-kino-uzavreno-silvestr",
+      "date": "2026-12-30",
+      "title": "Letní kino bude na Silvestra a Nový rok zavřené. Správce chrání ptáky před pyrotechnikou",
+      "lede": "Kulturní středisko uzavře areál Letního kina 31. prosince a 1. ledna. Důvodem je ochrana ptáků a jejich hnízdišť před pyrotechnikou.",
+      "tag": "příroda",
+      "sources": [
+        "e-usti.cz"
+      ],
+      "reading_time": "1 min"
+    },
     {
       "slug": "2026-12-29-implantat-hrudnik-operace",
       "date": "2026-12-29",
