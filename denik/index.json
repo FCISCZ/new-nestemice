@@ -1,7 +1,51 @@
 {
-  "generated": "2026-12-30T07:12:20Z",
+  "generated": "2026-12-30T14:12:50Z",
   "description": "Seznam článků deníku. Aktualizuje AI (Claude Code nebo designér) při přidání článku. Každý článek je markdown v denik/clanky/YYYY-MM-DD-slug.md s frontmatterem. AI NESMÍ měnit nic mimo denik/.",
   "articles": [
+    {
+      "slug": "2026-12-30-mestska-policie-vedeni-konci",
+      "date": "2026-12-30",
+      "title": "Městská policie v Ústí mění vedení. Ředitel Bakule i jeho zástupce končí na Silvestra",
+      "lede": "Pavel Bakule odchází po 36 letech na vlastní žádost, končí i zástupce Jan Novotný. Služebna v Krásném Březně zůstane zachovaná.",
+      "tag": "úřad",
+      "sources": [
+        "ustecky.denik.cz"
+      ],
+      "reading_time": "1 min"
+    },
+    {
+      "slug": "2026-12-30-straznici-tri-psi-utulek",
+      "date": "2026-12-30",
+      "title": "Strážníci odvezli za jediný den do útulku tři psy. Štěně někdo přivázal k plotu v centru",
+      "lede": "V úterý 29. prosince skončili v městském útulku tři psi bez majitelů. Strážníci radí mít psa kolem Silvestra na vodítku.",
+      "tag": "komunita",
+      "sources": [
+        "ustecky.denik.cz"
+      ],
+      "reading_time": "1 min"
+    },
+    {
+      "slug": "2026-12-30-hokejistka-hujova-usa",
+      "date": "2026-12-30",
+      "title": "Ústecká hokejistka Veronika Hujová míří do Ameriky. Čeká ji univerzitní tým u St. Louis",
+      "lede": "Odchovankyně Slovanu hraje v Rakousku, od září má nastoupit na Lindenwood University. Letos odmaturovala na Gymnáziu Jateční.",
+      "tag": "sport",
+      "sources": [
+        "ustecky.denik.cz"
+      ],
+      "reading_time": "1 min"
+    },
+    {
+      "slug": "2026-12-30-bukov-uklid-dobrovolnik",
+      "date": "2026-12-30",
+      "title": "Jiří Eichler uklidil na Bukově okolí čtyř stanovišť popelnic. Vyzval i ostatní",
+      "lede": "Úklid mu zabral dvě a půl hodiny. Odpadky posbíral i z trávy, silnice a chodníků a sousedů se zeptal, kdo se přidá.",
+      "tag": "lidé",
+      "sources": [
+        "e-usti.cz"
+      ],
+      "reading_time": "1 min"
+    },
     {
       "slug": "2026-12-30-albert-nestemice-najem",
       "date": "2026-12-30",
