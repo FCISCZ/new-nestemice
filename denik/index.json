@@ -1,7 +1,43 @@
 {
-  "generated": "2026-12-30T14:12:50Z",
+  "generated": "2026-12-31T07:13:04Z",
   "description": "Seznam článků deníku. Aktualizuje AI (Claude Code nebo designér) při přidání článku. Každý článek je markdown v denik/clanky/YYYY-MM-DD-slug.md s frontmatterem. AI NESMÍ měnit nic mimo denik/.",
   "articles": [
+    {
+      "slug": "2026-12-31-silvestr-novy-rok-provoz",
+      "date": "2026-12-31",
+      "title": "Silvestr a Nový rok prakticky. Úřad v Neštěmicích má zavřeno, MHD jezdí do devíti",
+      "lede": "Neštěmická radnice dnes neúřaduje. Denní linky MHD končí kolem 21. hodiny, lékárna v Masarykově nemocnici otevře 1. ledna od 9 do 18 hodin.",
+      "tag": "komunita",
+      "sources": [
+        "nestemice.eu",
+        "dpmul.cz",
+        "ustecky.denik.cz"
+      ],
+      "reading_time": "1 min"
+    },
+    {
+      "slug": "2026-12-31-ortopedie-grant-implantaty",
+      "date": "2026-12-31",
+      "title": "Ústecká ortopedie dostala 12 milionů na výzkum. Hledá, jak lépe spojit titan s kostí",
+      "lede": "Klinika v Masarykově nemocnici bude do roku 2030 zkoumat povrchy 3D tištěných implantátů. Pokusy proběhnou jen v laboratoři, bez pacientů.",
+      "tag": "lidé",
+      "sources": [
+        "e-usti.cz",
+        "ustecky.denik.cz"
+      ],
+      "reading_time": "1 min"
+    },
+    {
+      "slug": "2026-12-31-sluneta-ostrava-vyhra",
+      "date": "2026-12-31",
+      "title": "Sluneta zakončila rok výhrou nad Ostravou 103:94. Čeká ji nadstavba ve skupině A1",
+      "lede": "Basketbalisté Ústí po výhře v Pardubicích porazili doma i Ostravu. Nejvíc bodů dal Chayce Polynice, 26. Přišlo 1049 diváků.",
+      "tag": "sport",
+      "sources": [
+        "ustecky.denik.cz"
+      ],
+      "reading_time": "1 min"
+    },
     {
       "slug": "2026-12-30-mestska-policie-vedeni-konci",
       "date": "2026-12-30",
