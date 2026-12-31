@@ -1,7 +1,53 @@
 {
-  "generated": "2026-12-31T07:13:04Z",
+  "generated": "2026-12-31T14:13:27Z",
   "description": "Seznam článků deníku. Aktualizuje AI (Claude Code nebo designér) při přidání článku. Každý článek je markdown v denik/clanky/YYYY-MM-DD-slug.md s frontmatterem. AI NESMÍ měnit nic mimo denik/.",
   "articles": [
+    {
+      "slug": "2026-12-31-vystup-blansko-novy-rok",
+      "date": "2026-12-31",
+      "title": "Na Nový rok se jde na Blansko. Turisté čekají na zřícenině od poledne do tří",
+      "lede": "Klub českých turistů pořádá 1. ledna už 45. novoroční výstup na zříceninu hradu Blansko. Trasu si každý zvolí sám, na místě dostane fotografii.",
+      "tag": "komunita",
+      "sources": [
+        "kctul.cz",
+        "ustecky.denik.cz"
+      ],
+      "reading_time": "1 min"
+    },
+    {
+      "slug": "2026-12-31-mestska-policie-bendel-dotace",
+      "date": "2026-12-31",
+      "title": "Městskou policii zatím povede Petr Bendel. Město žádá o 1,2 milionu na prevenci",
+      "lede": "Nového ředitele strážníků musí pověřit zastupitelstvo. Radní mezitím schválili žádost o dotaci na čtyři asistenty prevence a program pro děti.",
+      "tag": "úřad",
+      "sources": [
+        "ustecky.denik.cz"
+      ],
+      "reading_time": "1 min"
+    },
+    {
+      "slug": "2026-12-31-volejbal-pribram-prohra",
+      "date": "2026-12-31",
+      "title": "Volejbalisté Ústí prohráli doma s Příbramí 1:3 a klesli na osmé místo",
+      "lede": "V posledním letošním zápase extraligy rozhodly těsné koncovky. Ve druhém setu mělo Ústí setbol, nakonec ho ztratilo 26:28.",
+      "tag": "sport",
+      "sources": [
+        "ustecky.denik.cz"
+      ],
+      "reading_time": "1 min"
+    },
+    {
+      "slug": "2026-12-31-chabarovice-zubni-ordinace",
+      "date": "2026-12-31",
+      "title": "V Chabařovicích otevře v lednu zubní ordinace. Místní mají registraci jistou",
+      "lede": "Ordinace vznikla ve zdravotním středisku na Husově náměstí. Bere pacienty všech pojišťoven, přihlásit se dá už teď přes internet.",
+      "tag": "lidé",
+      "sources": [
+        "e-usti.cz",
+        "citydentalklinik.cz"
+      ],
+      "reading_time": "1 min"
+    },
     {
       "slug": "2026-12-31-silvestr-novy-rok-provoz",
       "date": "2026-12-31",
