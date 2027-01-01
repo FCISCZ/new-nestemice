@@ -1,7 +1,40 @@
 {
-  "generated": "2026-12-31T14:13:27Z",
+  "generated": "2027-01-01T07:14:19Z",
   "description": "Seznam článků deníku. Aktualizuje AI (Claude Code nebo designér) při přidání článku. Každý článek je markdown v denik/clanky/YYYY-MM-DD-slug.md s frontmatterem. AI NESMÍ měnit nic mimo denik/.",
   "articles": [
+    {
+      "slug": "2027-01-01-besip-nova-koordinatorka",
+      "date": "2027-01-01",
+      "title": "BESIP má v kraji novou koordinátorku. Veronika Raková chce do prevence zapojit školy i města",
+      "lede": "Dřív vedla polygon na mosteckém autodromu. Dopravní prevence by podle ní neměla stát na jednorázových akcích a měla by myslet i na seniory.",
+      "tag": "doprava",
+      "sources": [
+        "ustecky.denik.cz"
+      ],
+      "reading_time": "1 min"
+    },
+    {
+      "slug": "2027-01-01-taekwondo-pelhrimov-zlato",
+      "date": "2027-01-01",
+      "title": "Ústečtí taekwondisté přivezli z Pelhřimova dvě zlata. Mají i nejlepší závodnici mezi kadety B",
+      "lede": "Oddíl Koguryo dojang uspěl na 30. ročníku vánočního turnaje. Jeden ze zlatých medailistů byl přitom na závodech teprve podruhé.",
+      "tag": "sport",
+      "sources": [
+        "ustecky.denik.cz"
+      ],
+      "reading_time": "1 min"
+    },
+    {
+      "slug": "2027-01-01-ms-pomnenka-predvanocni-cas",
+      "date": "2027-01-01",
+      "title": "Předškoláci z Pomněnky zpívali koledy v Krásném Březně i na Lidickém náměstí",
+      "lede": "Děti z mateřské školy vystoupily v prosinci třikrát, poprvé v centru denních služeb Kostka. Ozdobily i stromeček v atriu magistrátu.",
+      "tag": "komunita",
+      "sources": [
+        "ustecky.denik.cz"
+      ],
+      "reading_time": "1 min"
+    },
     {
       "slug": "2026-12-31-vystup-blansko-novy-rok",
       "date": "2026-12-31",
