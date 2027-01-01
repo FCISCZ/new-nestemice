@@ -1,7 +1,54 @@
 {
-  "generated": "2027-01-01T07:14:19Z",
+  "generated": "2027-01-01T14:13:28Z",
   "description": "Seznam článků deníku. Aktualizuje AI (Claude Code nebo designér) při přidání článku. Každý článek je markdown v denik/clanky/YYYY-MM-DD-slug.md s frontmatterem. AI NESMÍ měnit nic mimo denik/.",
   "articles": [
+    {
+      "slug": "2027-01-01-silvestr-hasici-krasne-brezno",
+      "date": "2027-01-01",
+      "title": "Hasiči měli v Ústí o silvestrovské noci patnáct požárů. Hořel i prázdný dům v Krásném Březně",
+      "lede": "V celém kraji hasiči vyjeli k 64 požárům, nejvíc v prvních dvou hodinách nového roku. V Ústí hořel také bývalý hotel Máj.",
+      "tag": "komunita",
+      "sources": [
+        "ustecky.denik.cz",
+        "e-usti.cz"
+      ],
+      "reading_time": "1 min"
+    },
+    {
+      "slug": "2027-01-01-silvestr-zachranari-policie",
+      "date": "2027-01-01",
+      "title": "Záchranka měla o silvestrovské noci 190 výjezdů. Pyrotechnika zranila pět lidí",
+      "lede": "Přes 80 výjezdů se týkalo úrazů, často po alkoholu. V Jirkově muž rozbil obuškem okno sanitky. Policie mluví o poměrně klidné noci.",
+      "tag": "komunita",
+      "sources": [
+        "ustecky.denik.cz",
+        "e-usti.cz"
+      ],
+      "reading_time": "1 min"
+    },
+    {
+      "slug": "2027-01-01-prvni-miminko-2027",
+      "date": "2027-01-01",
+      "title": "První miminko roku v ústecké porodnici je Mariana. Narodila se tři minuty před jednou ráno",
+      "lede": "Holčička z Ústí přišla na svět v Masarykově nemocnici 1. ledna v 0.57. Je prvním letošním dítětem v porodnicích Krajské zdravotní.",
+      "tag": "lidé",
+      "sources": [
+        "ustecky.denik.cz",
+        "e-usti.cz"
+      ],
+      "reading_time": "1 min"
+    },
+    {
+      "slug": "2027-01-01-silvestrovsky-beh-vysledky",
+      "date": "2027-01-01",
+      "title": "Silvestrovský běh ve Velkém Březně vyhráli Petr Zuda a Barbora Maříková",
+      "lede": "Na pětikilometrovou trať podél Labe vyběhlo v poslední den roku 70 lidí, včetně celých rodin. Nejstaršímu účastníkovi bylo 77 let.",
+      "tag": "sport",
+      "sources": [
+        "ustecky.denik.cz"
+      ],
+      "reading_time": "1 min"
+    },
     {
       "slug": "2027-01-01-besip-nova-koordinatorka",
       "date": "2027-01-01",
