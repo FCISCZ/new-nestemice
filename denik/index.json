@@ -1,7 +1,40 @@
 {
-  "generated": "2027-01-01T14:13:28Z",
+  "generated": "2027-01-02T07:13:56Z",
   "description": "Seznam článků deníku. Aktualizuje AI (Claude Code nebo designér) při přidání článku. Každý článek je markdown v denik/clanky/YYYY-MM-DD-slug.md s frontmatterem. AI NESMÍ měnit nic mimo denik/.",
   "articles": [
+    {
+      "slug": "2027-01-02-ohnostroj-vetruse-ohlasy",
+      "date": "2027-01-02",
+      "title": "Novoroční ohňostroj nad Větruší sledovaly stovky lidí. Část z nich čekala víc",
+      "lede": "Tichý ohňostroj stál město asi 550 tisíc korun. Někteří diváci odcházeli nadšení, jiným připadal krátký nebo jim chyběla hudba.",
+      "tag": "komunita",
+      "sources": [
+        "ustecky.denik.cz"
+      ],
+      "reading_time": "1 min"
+    },
+    {
+      "slug": "2027-01-02-ddm-leden-deti",
+      "date": "2027-01-02",
+      "title": "DDM zve v lednu děti do vesmíru, na pohádku i na pololetní koblihy",
+      "lede": "Dům dětí a mládeže zve na Ponorku.smysly, pohádku Zvířátka a loupežníci i celodenní program na pololetní prázdniny 29. ledna.",
+      "tag": "kultura",
+      "sources": [
+        "ddmul.cz"
+      ],
+      "reading_time": "1 min"
+    },
+    {
+      "slug": "2027-01-02-ksul-leden-program",
+      "date": "2027-01-02",
+      "title": "Pěšky z Bali do Česka i příběhy Charty 77. Co chystá v lednu ústecké kulturní středisko",
+      "lede": "V Národním domě a Domě kultury začíná nový rok cestovatelskou přednáškou 7. ledna. Následují zimní filmy, divadlo pro děti i vyprávění o Chartě 77.",
+      "tag": "kultura",
+      "sources": [
+        "ksul.cz"
+      ],
+      "reading_time": "1 min"
+    },
     {
       "slug": "2027-01-01-silvestr-hasici-krasne-brezno",
       "date": "2027-01-01",
